@@ -521,6 +521,84 @@
       .header-tag { display: none; }
       .guarantee-box { text-align: center; justify-items: center; }
     }
+
+    /* Price inline strip in Hero */
+    .hero-price-row {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      margin: 14px 0 14px;
+      flex-wrap: wrap;
+    }
+    .hero-price-val {
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--charcoal);
+      letter-spacing: -0.02em;
+    }
+    .hero-price-note {
+      font-size: 13.5px;
+      color: var(--sage);
+      font-weight: 600;
+      background: var(--sage-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    /* Veja por dentro do guia */
+    .preview-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 28px;
+      margin-top: 28px;
+    }
+    .preview-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+    .preview-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-bottom: 1px solid var(--border);
+    }
+    .preview-cap {
+      padding: 16px 20px;
+    }
+    .preview-cap strong {
+      display: block;
+      font-size: 15.5px;
+      color: var(--charcoal);
+      margin-bottom: 4px;
+    }
+    .preview-cap span {
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    @media (max-width: 860px) {
+      .topbar { font-size: 11.5px; padding: 6px 10px; }
+      header.site-header { padding: 10px 0; }
+      .header-tag { display: none; }
+      .hero { padding: 14px 0 28px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 16px; }
+      .hero-media { order: -1; }
+      .hero-card { border-radius: 14px; }
+      .hero-card img { height: 185px; width: 100%; object-fit: cover; }
+      .hero-card-cap { padding: 9px 12px; font-size: 12px; }
+      .pill { font-size: 11px; padding: 5px 11px; margin-bottom: 8px; }
+      .hero h1 { font-size: 27px !important; line-height: 1.13 !important; margin-bottom: 8px !important; }
+      .hero-sub { font-size: 14.5px !important; line-height: 1.45 !important; margin-bottom: 10px !important; }
+      .hero-bullets { display: none; }
+      .hero-price-row { margin: 8px 0 10px; }
+      .hero-price-val { font-size: 26px; }
+      .btn-cta { width: 100%; text-align: center; justify-content: center; padding: 15px 18px !important; font-size: 16px !important; }
+      .cta-micro { gap: 8px !important; font-size: 12px !important; margin-top: 8px !important; justify-content: center; }
+      .preview-grid { grid-template-columns: 1fr; gap: 20px; }
+    }
   </style>
 </head>
 <body>
@@ -543,7 +621,7 @@
           <div class="pill">Método Graus &amp; Minutos · Air Fryer PT-PT</div>
           <h1>Não é o frango — são os <em>graus</em> e os <em>minutos</em>.</h1>
           <p class="hero-sub">
-            Deixe de adivinhar temperaturas e tirar comida seca ou mole da air fryer. Tenha <strong>150 receitas práticas em Português de Portugal</strong> com graus exatos, minutos exatos e o momento certo de virar — usando ingredientes simples do supermercado.
+            <strong>150 receitas práticas em PT-PT</strong> com graus exatos, minutos exatos e o momento certo de virar — jantares estaladiços em 15 minutos com ingredientes do supermercado.
           </p>
           <ul class="hero-bullets">
             <li><strong>150 receitas reais</strong>: carnes, aves, peixes, batatas estaladiças, legumes e entradas</li>
@@ -551,6 +629,10 @@
             <li><strong>Tabela-base por família de ingredientes</strong> + Bónus de 4 semanas de menus rápidos (D+7)</li>
             <li>Funciona em <strong>qualquer marca ou capacidade</strong> de fritadeira de ar quente</li>
           </ul>
+          <div class="hero-price-row">
+            <span class="hero-price-val">12,90 €</span>
+            <span class="hero-price-note">IVA incluído · Acesso imediato em PDF</span>
+          </div>
           <a class="btn-cta" data-checkout-cta href="https://pay.hotmart.com/Q109175518Y?checkoutMode=10" onclick="trackCheckoutClick()">
             Quero as 150 Receitas — 12,90 € →
           </a>
@@ -618,6 +700,34 @@
           <a class="btn-cta" data-checkout-cta href="https://pay.hotmart.com/Q109175518Y?checkoutMode=10" onclick="trackCheckoutClick()">
             Descarregar o Guia Completo — 12,90 € →
           </a>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- INSIDE PREVIEW -->
+    <section class="sec">
+      <div class="container">
+        <div class="sec-head center">
+          <div class="sec-kicker">Veja por dentro do guia</div>
+          <h2>Páginas reais do PDF — claras, visuais e prontas para a cozinha</h2>
+          <p>Nada de blocos de texto confusos. Recebe o método ilustrado e a <strong>Tabela Imprimível de Graus &amp; Minutos</strong> pronta para colar no frigorífico ou consultar no telemóvel.</p>
+        </div>
+        <div class="preview-grid">
+          <div class="preview-card">
+            <img src="./assets/preview-m1.png" alt="Pré-visualização do Módulo 1: comparativo visual e os 5 erros clássicos na air fryer" loading="lazy" />
+            <div class="preview-cap">
+              <strong>Módulo 1 · Comparativo visual e os 5 erros clássicos</strong>
+              <span>Porque o frango seca a 200 °C e como acertar crosta dourada e interior suculento à primeira.</span>
+            </div>
+          </div>
+          <div class="preview-card">
+            <img src="./assets/preview-tabela.png" alt="Pré-visualização da Tabela Rápida de Graus e Minutos imprimível" loading="lazy" />
+            <div class="preview-cap">
+              <strong>Página 3 · Tabela Rápida de Graus &amp; Minutos (imprimível)</strong>
+              <span>Organizada por cores — carnes, peixes, batatas, legumes e ovos com °C, minutos e tempo de virar.</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
