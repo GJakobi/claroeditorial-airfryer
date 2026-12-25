@@ -3,7 +3,7 @@ window.SITE_CONFIG = {
   siteDomain: "airfryer.claroeditorial.com",
   siteName: "Cozinha Estaladiça",
   checkoutUrl: "https://pay.hotmart.com/Q109175518Y?checkoutMode=10",
-  pixelId: "1497876189143913",
+  pixelId: "1504985188509464",
   priceEur: 12.9,
   supportEmail: "contacto@claroeditorial.com"
 };
