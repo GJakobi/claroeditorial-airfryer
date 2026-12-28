@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Cansado de Comida Seca na Air Fryer? 150 Receitas em 15 Minutos — Cozinha Estaladiça | PT-PT</title>
+  <title>Não é o Frango — São os Graus e os Minutos | 150 Receitas de Air Fryer PT-PT — Cozinha Estaladiça</title>
   <meta name="description" content="Não é o frango — são os graus e os minutos. 150 receitas práticas para air fryer em Português de Portugal com temperaturas e tempos exatos. Acesso imediato em PDF por 12,90 € (IVA incluído)." />
   <link rel="canonical" href="https://airfryer.claroeditorial.com/" />
   <link rel="icon" href="./favicon.ico" />
@@ -12,7 +12,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="pt_PT" />
   <meta property="og:site_name" content="Cozinha Estaladiça · Claro Editorial" />
-  <meta property="og:title" content="150 Receitas de Air Fryer com Graus e Minutos Exatos — Cozinha Estaladiça" />
+  <meta property="og:title" content="Não é o Frango — São os Graus e os Minutos | 150 Receitas de Air Fryer (PT-PT)" />
   <meta property="og:description" content="Carnes suculentas, batatas verdadeiramente estaladiças e jantares em 15 minutos com ingredientes do supermercado. Acesso imediato em PDF por 12,90 €." />
   <meta property="og:url" content="https://airfryer.claroeditorial.com/" />
   <meta property="og:image" content="https://airfryer.claroeditorial.com/assets/og-image.jpg" />
@@ -64,6 +64,8 @@
       --amber-soft: #FDF0E6;
       --sage: #3B5E42;
       --sage-soft: #ECF3ED;
+      --danger: #9B2C2C;
+      --danger-soft: #FDF2F2;
       --gold: #D99126;
       --ink: #1F2428;
       --muted: #555D63;
@@ -91,14 +93,14 @@
       color: #FAF6F0;
       font-size: 13px;
       text-align: center;
-      padding: 9px 16px;
-      letter-spacing: 0.02em;
+      padding: 8px 14px;
+      letter-spacing: 0.015em;
     }
     .topbar strong { color: #F5C37E; }
 
     /* Header */
     header.site-header {
-      padding: 16px 0;
+      padding: 14px 0;
       border-bottom: 1px solid var(--border);
       background: rgba(250, 246, 240, 0.94);
       backdrop-filter: blur(8px);
@@ -115,17 +117,17 @@
     .brand {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 9px;
       font-weight: 700;
       letter-spacing: 0.08em;
       text-transform: uppercase;
-      font-size: 13.5px;
+      font-size: 13px;
       color: var(--charcoal);
       text-decoration: none;
     }
     .brand-dot {
-      width: 12px;
-      height: 12px;
+      width: 11px;
+      height: 11px;
       border-radius: 50%;
       background: var(--amber);
       box-shadow: 0 0 0 4px var(--amber-soft);
@@ -138,13 +140,13 @@
 
     /* Hero */
     .hero {
-      padding: 30px 0 44px;
+      padding: 32px 0 44px;
       background: radial-gradient(circle at 82% 18%, rgba(200, 90, 23, 0.08), transparent 45%), var(--bg);
     }
     .hero-grid {
       display: grid;
-      grid-template-columns: 1.08fr 0.92fr;
-      gap: 40px;
+      grid-template-columns: 1.06fr 0.94fr;
+      gap: 38px;
       align-items: center;
     }
     .pill {
@@ -153,41 +155,59 @@
       gap: 8px;
       background: var(--amber-soft);
       color: var(--amber-dark);
-      font-size: 12.5px;
+      font-size: 12px;
       font-weight: 700;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.07em;
       text-transform: uppercase;
-      padding: 7px 14px;
+      padding: 6px 13px;
       border-radius: 999px;
-      margin-bottom: 18px;
+      margin-bottom: 14px;
     }
     h1, h2, h3 {
       font-family: 'Playfair Display', Georgia, serif;
       color: var(--charcoal);
-      line-height: 1.15;
+      line-height: 1.14;
     }
     .hero h1 {
-      font-size: clamp(30px, 3.6vw, 42px);
+      font-size: clamp(30px, 3.8vw, 44px);
       margin-bottom: 14px;
       letter-spacing: -0.015em;
     }
     .hero h1 em { color: var(--amber); font-style: italic; }
     .hero-sub {
-      font-size: 17.5px;
+      font-size: 17px;
       color: var(--muted);
-      margin-bottom: 24px;
+      margin-bottom: 18px;
       max-width: 540px;
+    }
+    .hero-price-row {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 0 0 16px;
+    }
+    .hero-price-val {
+      font-size: 30px;
+      font-weight: 800;
+      color: var(--charcoal);
+      letter-spacing: -0.02em;
+    }
+    .hero-price-note {
+      font-size: 13.5px;
+      color: var(--muted);
+      font-weight: 500;
     }
     .hero-bullets {
       list-style: none;
-      margin-bottom: 28px;
+      margin-top: 20px;
       display: grid;
-      gap: 9px;
+      gap: 8px;
     }
     .hero-bullets li {
-      padding-left: 26px;
+      padding-left: 24px;
       position: relative;
-      font-size: 15.5px;
+      font-size: 15px;
       color: var(--ink);
     }
     .hero-bullets li::before {
@@ -207,7 +227,7 @@
       text-decoration: none;
       font-weight: 700;
       font-size: 17px;
-      padding: 17px 30px;
+      padding: 16px 28px;
       border-radius: 12px;
       box-shadow: 0 12px 26px rgba(200, 90, 23, 0.28);
       transition: transform 0.15s ease, background 0.15s ease;
@@ -216,28 +236,54 @@
     .cta-micro {
       display: flex;
       flex-wrap: wrap;
-      gap: 14px;
-      margin-top: 13px;
+      gap: 12px;
+      margin-top: 11px;
       font-size: 13px;
       color: var(--muted);
     }
     .cta-micro.center { justify-content: center; }
 
-    .hero-media {
-      position: relative;
-    }
-    .hero-card {
+    /* Hero visual comparative (seco vs. suculento) */
+    .hero-media { position: relative; }
+    .compare-hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 20px;
-      overflow: hidden;
+      border-radius: 18px;
+      padding: 10px;
       box-shadow: var(--shadow);
     }
-    .hero-card img {
-      width: 100%;
-      aspect-ratio: 4 / 3;
-      object-fit: cover;
+    .compare-pane {
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #1F2428;
     }
+    .compare-pane img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      display: block;
+    }
+    .compare-tag {
+      position: absolute;
+      left: 8px;
+      right: 8px;
+      bottom: 8px;
+      padding: 7px 9px;
+      border-radius: 8px;
+      font-size: 12px;
+      line-height: 1.25;
+      font-weight: 700;
+      color: #FFFFFF;
+      backdrop-filter: blur(4px);
+    }
+    .compare-tag.bad { background: rgba(155, 44, 44, 0.90); }
+    .compare-tag.good { background: rgba(59, 94, 66, 0.92); }
+    .compare-tag span { display: block; font-weight: 500; font-size: 11px; opacity: 0.95; }
+
     .hero-card-cap {
       padding: 16px 20px;
       display: flex;
@@ -546,6 +592,8 @@
     }
 
     /* Veja por dentro do guia */
+
+    /* Veja por dentro do guia */
     .preview-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
@@ -565,75 +613,208 @@
       display: block;
       border-bottom: 1px solid var(--border);
     }
-    .preview-cap {
-      padding: 16px 20px;
-    }
-    .preview-cap strong {
-      display: block;
-      font-size: 15.5px;
-      color: var(--charcoal);
-      margin-bottom: 4px;
-    }
-    .preview-cap span {
-      font-size: 13.5px;
-      color: var(--muted);
-    }
+    .preview-cap { padding: 16px 20px; }
+    .preview-cap strong { display: block; font-size: 15.5px; color: var(--charcoal); margin-bottom: 4px; }
+    .preview-cap span { font-size: 13.5px; color: var(--muted); }
 
-    @media (max-width: 860px) {
-      .topbar { font-size: 11.5px; padding: 6px 10px; }
-      header.site-header { padding: 10px 0; }
-      .header-tag { display: none; }
-      .hero { padding: 14px 0 28px; }
-      .hero-grid { grid-template-columns: 1fr; gap: 16px; }
-      .hero-media { order: -1; }
-      .hero-card { border-radius: 14px; }
-      .hero-card img { height: 150px; width: 100%; object-fit: cover; }
-      .hero-card-cap { padding: 9px 12px; font-size: 12px; }
-      .pill { font-size: 11px; padding: 5px 11px; margin-bottom: 8px; }
-      .hero h1 { font-size: 27px !important; line-height: 1.13 !important; margin-bottom: 8px !important; }
-      .hero-sub { font-size: 14.5px !important; line-height: 1.45 !important; margin-bottom: 10px !important; }
-      .hero-bullets { display: none; }
-      .hero-price-row { margin: 8px 0 10px; }
-      .hero-price-val { font-size: 26px; }
-      .btn-cta { width: 100%; text-align: center; justify-content: center; padding: 15px 18px !important; font-size: 16px !important; }
-      .cta-micro { gap: 8px !important; font-size: 12px !important; margin-top: 8px !important; justify-content: center; }
-      .preview-grid { grid-template-columns: 1fr; gap: 20px; }
-    }
-
-    /* DR upgrade 28/12/2026 — preço ancorado, prova, sticky mobile */
-    .hero-price-old { font-size: 18px; color: var(--muted); text-decoration: line-through; font-weight: 600; }
-    .hero-rating { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 13.5px; color: var(--muted); margin: 0 0 12px; }
-    .hero-rating .stars { color: #E0A100; letter-spacing: 1px; font-size: 15px; }
-    .hero-rating strong { color: var(--charcoal); }
+    /* Proof strip (sinais reais verificáveis) */
     .proof-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
     .proof-item { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 16px 18px; box-shadow: var(--shadow); }
     .proof-item strong { display: block; color: var(--charcoal); font-size: 15.5px; margin-bottom: 4px; }
     .proof-item span { color: var(--muted); font-size: 14px; }
-    .proof-rating { text-align: center; margin-bottom: 18px; font-size: 16px; color: var(--charcoal); }
-    .proof-rating .stars { color: #E0A100; letter-spacing: 2px; }
+
+    /* Objeção: Porquê pagar 12,90 € vs grátis */
+    .vs-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+      margin-top: 24px;
+    }
+    .vs-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+    .vs-card.win {
+      border: 2px solid var(--sage);
+      background: linear-gradient(180deg, #FFFFFF 0%, #F7FBF7 100%);
+    }
+    .vs-card h3 { font-size: 20px; margin-bottom: 14px; }
+    .vs-list { list-style: none; display: grid; gap: 11px; }
+    .vs-list li { padding-left: 24px; position: relative; font-size: 14.5px; color: var(--ink); }
+    .vs-list.bad li::before { content: "✗"; position: absolute; left: 0; color: var(--danger); font-weight: 800; }
+    .vs-list.good li::before { content: "✓"; position: absolute; left: 0; color: var(--sage); font-weight: 800; }
+
+    /* Amostra real de 1 receita completa */
+    .sample-recipe {
+      max-width: 780px;
+      margin: 26px auto 0;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--amber);
+      border-radius: 18px;
+      padding: 28px;
+      box-shadow: var(--shadow);
+    }
+    .sample-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 18px;
+    }
+    .sample-head h3 { font-size: 23px; }
+    .sample-specs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .spec-chip {
+      background: var(--amber-soft);
+      color: var(--amber-dark);
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 999px;
+    }
+    .spec-chip.sage { background: var(--sage-soft); color: var(--sage); }
+    .sample-body {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 24px;
+    }
+    .sample-body h4 {
+      font-family: 'Inter', sans-serif;
+      font-size: 12.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--amber-dark);
+      margin-bottom: 10px;
+    }
+    .sample-ing { list-style: disc; padding-left: 18px; font-size: 14.5px; color: var(--ink); display: grid; gap: 6px; }
+    .sample-steps { padding-left: 18px; font-size: 14.5px; color: var(--ink); display: grid; gap: 8px; }
+    .sample-tip {
+      margin-top: 18px;
+      background: var(--sage-soft);
+      border-left: 4px solid var(--sage);
+      padding: 13px 16px;
+      border-radius: 10px;
+      font-size: 14px;
+      color: var(--charcoal);
+    }
+
+    /* Sticky mobile CTA bar */
     .sticky-cta { display: none; }
+
     @media (max-width: 860px) {
-      .proof-strip { grid-template-columns: 1fr; }
-      body { padding-bottom: 78px; }
+      .container { padding: 0 14px; }
+      .topbar {
+        font-size: 11px;
+        padding: 5px 8px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      header.site-header {
+        padding: 7px 0;
+        position: static;
+      }
+      .brand { font-size: 12px; gap: 7px; }
+      .brand-dot { width: 9px; height: 9px; box-shadow: 0 0 0 3px var(--amber-soft); }
+      .header-tag { display: none; }
+
+      /* Dobra 1 compacta: garante CTA 100% inteiro em 360x740, 375x667 e 390x700 (Meta in-app) */
+      .hero { padding: 10px 0 22px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 10px; }
+      .hero-media { order: -1; }
+      .compare-hero {
+        padding: 6px;
+        gap: 6px;
+        border-radius: 13px;
+      }
+      .compare-pane { border-radius: 9px; }
+      .compare-pane img {
+        aspect-ratio: auto;
+        height: 118px;
+      }
+      .compare-tag {
+        left: 5px;
+        right: 5px;
+        bottom: 5px;
+        padding: 4px 6px;
+        font-size: 10.5px;
+        border-radius: 6px;
+      }
+      .compare-tag span { font-size: 9.5px; }
+
+      .pill { display: none; }
+      .hero h1 {
+        font-size: 25px !important;
+        line-height: 1.12 !important;
+        margin-bottom: 6px !important;
+      }
+      .hero-sub {
+        font-size: 14px !important;
+        line-height: 1.4 !important;
+        margin-bottom: 10px !important;
+      }
+      .hero-price-row {
+        margin: 0 0 10px;
+        gap: 8px;
+      }
+      .hero-price-val { font-size: 25px; }
+      .hero-price-note { font-size: 12px; }
+      .hero-bullets { display: none; }
+      .btn-cta {
+        width: 100%;
+        text-align: center;
+        justify-content: center;
+        padding: 14px 16px !important;
+        font-size: 15.5px !important;
+      }
+      .cta-micro {
+        gap: 8px !important;
+        font-size: 11.5px !important;
+        margin-top: 8px !important;
+        justify-content: center;
+      }
+
+      .preview-grid, .proof-strip, .vs-grid, .sample-body { grid-template-columns: 1fr; gap: 16px; }
+      .sample-recipe { padding: 18px; }
+      body { padding-bottom: 76px; }
       .sticky-cta {
-        display: flex; transform: translateY(110%); transition: transform 0.2s ease; align-items: center; justify-content: space-between; gap: 12px;
-        position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
-        background: rgba(255,255,255,0.97); border-top: 1px solid var(--border);
+        display: flex;
+        transform: translateY(110%);
+        transition: transform 0.2s ease;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 40;
+        background: rgba(255,255,255,0.97);
+        border-top: 1px solid var(--border);
         padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
         box-shadow: 0 -8px 24px rgba(31,36,40,0.12);
       }
-      .sticky-cta .sticky-price { line-height: 1.15; white-space: nowrap; }
-      .sticky-cta .sticky-price s { display: block; color: var(--muted); font-size: 12px; }
-      .sticky-cta .sticky-price strong { font-size: 20px; color: var(--charcoal); }
       .sticky-cta.is-visible { transform: translateY(0); }
-      .sticky-cta .btn-cta { width: auto !important; flex: 1; padding: 13px 14px !important; font-size: 15px !important; border-radius: 10px; }
-      .hero h1 { font-size: 25px !important; }
+      .sticky-cta .sticky-price { line-height: 1.15; white-space: nowrap; }
+      .sticky-cta .sticky-price small { display: block; color: var(--muted); font-size: 11px; font-weight: 500; }
+      .sticky-cta .sticky-price strong { font-size: 20px; color: var(--charcoal); font-weight: 800; }
+      .sticky-cta .btn-cta { padding: 12px 14px !important; font-size: 14.5px !important; flex: 1; }
     }
   </style>
 </head>
 <body>
   <div class="topbar">
-    Guia Digital em <strong>Português de Portugal</strong> · Acesso imediato em PDF · <strong>12,90 € (IVA incluído)</strong>
+    Guia Digital <strong>PT-PT</strong> · PDF Imediato · <strong>12,90 € (IVA incl.)</strong>
   </div>
 
   <header class="site-header">
@@ -648,15 +829,13 @@
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <div class="pill">Janeiro · Depois das festas · Air Fryer PT-PT</div>
-          <h1>Cansado de comida <em>seca</em> na air fryer e de jantar sempre o mesmo depois das festas?</h1>
+          <div class="pill">Método Graus &amp; Minutos · Air Fryer PT-PT</div>
+          <h1>Não é o frango — são os <em>graus</em> e os <em>minutos</em>.</h1>
           <p class="hero-sub">
-            Não é o frango — são os <strong>graus</strong> e os <strong>minutos</strong>. <strong>150 receitas rápidas de 15 minutos</strong>, estaladiças por fora e suculentas por dentro, com a temperatura e o tempo exatos de cada uma. Em PT-PT, com ingredientes do supermercado.
+            <strong>150 receitas de air fryer em PT-PT</strong> com °C e minutos exatos para carnes suculentas, batatas estaladiças e jantares em 15 minutos com ingredientes do supermercado.
           </p>
 
-          <div class="hero-rating"><span class="stars">★★★★★</span> <strong>4.9</strong> (92)</div>
           <div class="hero-price-row">
-            <span class="hero-price-old">29,00 €</span>
             <span class="hero-price-val">12,90 €</span>
             <span class="hero-price-note">IVA incluído · Acesso imediato em PDF</span>
           </div>
@@ -665,38 +844,39 @@
           </a>
           <div class="cta-micro">
             <span>✓ Acesso imediato em PDF</span>
-            <span>✓ IVA incluído (sem taxas surpresa)</span>
-            <span>✓ 15 dias de garantia</span>
+            <span>✓ 15 dias garantia Hotmart</span>
+            <span>✓ Tabela de graus incluída</span>
           </div>
           <ul class="hero-bullets">
-            <li><strong>150 receitas reais</strong>: carnes, aves, peixes, batatas estaladiças, legumes e entradas</li>
-            <li><strong>Jantares em 12 a 15 minutos</strong> sem sujar tachos nem frigideiras</li>
-            <li><strong>Tabela-base por família de ingredientes</strong> + Bónus de 4 semanas de menus rápidos</li>
-            <li>Funciona em <strong>qualquer marca ou capacidade</strong> de fritadeira de ar quente</li>
+            <li><strong>150 receitas completas</strong>: carnes, aves, peixes, batatas estaladiças, legumes e entradas</li>
+            <li><strong>Jantares em 10 a 15 minutos</strong> sem sujar tachos nem frigideiras</li>
+            <li><strong>Tabela imprimível de graus e minutos</strong> + Bónus de 4 semanas de menus e limpeza</li>
+            <li>Funciona em <strong>qualquer marca ou capacidade</strong> (3,5 L a 9 L)</li>
           </ul>
         </div>
 
         <div class="hero-media">
-          <div class="hero-card">
-            <img src="./assets/hero.jpg" alt="Coxas de frango douradas com batatas estaladiças e courgette na air fryer" />
-            <div class="hero-card-cap">
-              <div><strong>Crosta dourada, interior suculento</strong><br/>Sem adivinhar graus nem queimar o jantar</div>
-              <span class="rating-chip">★ 4.9 (92)</span>
+          <div class="compare-hero">
+            <div class="compare-pane">
+              <img src="./assets/compare-dry.webp" width="420" height="420" alt="Peito de frango seco feito a 200 graus no olhómetro" fetchpriority="high" />
+              <div class="compare-tag bad">✗ 200 °C no olhómetro<span>Queima fora, seca dentro</span></div>
+            </div>
+            <div class="compare-pane">
+              <img src="./assets/compare-juicy.webp" width="420" height="420" alt="Peito de frango dourado e suculento feito a 180 graus em 15 minutos" fetchpriority="high" />
+              <div class="compare-tag good">✓ 180 °C · 15 min<span>Dourado fora, suculento dentro</span></div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-
-    <!-- PROVA / CONTEÚDO -->
-    <section class="sec" style="padding-top:28px; padding-bottom:28px;">
+    <!-- SINAIS VERIFICÁVEIS DE CONFIANÇA -->
+    <section class="sec" style="padding-top:24px; padding-bottom:24px;">
       <div class="container">
-        <div class="proof-rating"><span class="stars">★★★★★</span> <strong>4.9</strong> (92)</div>
         <div class="proof-strip">
-          <div class="proof-item"><strong>150 receitas com °C e minutos exatos</strong><span>Cada receita indica a temperatura, o tempo e o momento de virar.</span></div>
-          <div class="proof-item"><strong>Jantares em 15 minutos</strong><span>Carnes, peixes, batatas, legumes, entradas e pequenos-almoços num só cesto.</span></div>
-          <div class="proof-item"><strong>15 dias de garantia</strong><span>Se não facilitar os seus jantares, devolvemos 100% do valor pago.</span></div>
+          <div class="proof-item"><strong>Acesso imediato em PDF</strong><span>4 módulos completos (150 receitas) + Tabela Imprimível de Graus &amp; Minutos no seu e-mail em segundos.</span></div>
+          <div class="proof-item"><strong>Garantia de 15 dias pela Hotmart</strong><span>Pagamento seguro (MB WAY, Multibanco, Cartão ou PayPal) com reembolso de 100% sem perguntas.</span></div>
+          <div class="proof-item"><strong>100% Português de Portugal</strong><span>Gramas, °C e ingredientes reais do Continente, Pingo Doce, Lidl e Mercadona — sem traduções estranhas.</span></div>
         </div>
       </div>
     </section>
@@ -705,9 +885,9 @@
     <section class="sec alt">
       <div class="container">
         <div class="sec-head center">
-          <div class="sec-kicker">Porque é que quase todos desistem da air fryer</div>
-          <h2>Os 3 problemas que resolvem o ponto estaladiço à primeira</h2>
-          <p>A maioria das pessoas usa a air fryer só para aquecer batatas congeladas porque ninguém lhes explicou as regras simples de temperatura e circulação de ar.</p>
+          <div class="sec-kicker">Porque é que a air fryer acaba parada na bancada</div>
+          <h2>Os 3 ajustes que resolvem o ponto estaladiço à primeira</h2>
+          <p>A maioria das pessoas usa a air fryer só para aquecer batatas congeladas porque ninguém lhes deu as temperaturas exatas nem a regra da circulação de ar.</p>
         </div>
 
         <div class="grid-3">
@@ -719,13 +899,99 @@
           <div class="card">
             <div class="card-icon">2</div>
             <h3>Batatas e legumes moles</h3>
-            <p>Humidade superficial + cesto cheio cria vapor em vez de crocância. O ajuste de 2 minutos e o espaçamento correto mudam o resultado na hora.</p>
+            <p>Humidade superficial + cesto cheio cria vapor em vez de crocância. Secar com papel e dar espaço no cesto muda o resultado na hora.</p>
           </div>
           <div class="card">
             <div class="card-icon">3</div>
             <h3>Falta de ideias às 20h</h3>
-            <p>Quando chega cansado a casa, precisa de abrir o guia no telemóvel, ver graus e minutos claros e pôr o jantar na mesa em 15 minutos.</p>
+            <p>Ao chegar a casa depois do trabalho, basta abrir o PDF no telemóvel, seguir °C e minutos exatos e pôr o jantar na mesa em 15 minutos.</p>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OBJEÇÃO: PORQUE PAGAR 12,90 € SE HÁ RECEITAS GRÁTIS -->
+    <section class="sec">
+      <div class="container">
+        <div class="sec-head center">
+          <div class="sec-kicker">Pergunta Honesta</div>
+          <h2>Porque pagar 12,90 € se há receitas grátis no Google e no YouTube?</h2>
+          <p>Pode encontrar receitas soltas na internet — mas quase sempre paga com tempo perdido, comida seca e ingredientes que não existem no supermercado em Portugal.</p>
+        </div>
+
+        <div class="vs-grid">
+          <div class="vs-card">
+            <h3>Pesquisar grátis às 20h</h3>
+            <ul class="vs-list bad">
+              <li>Ver vídeos de 8 minutos com anúncios só para descobrir 1 temperatura.</li>
+              <li>Receitas em inglês (°F, <em>cups</em>) ou PT-BR com ingredientes difíceis de achar em Portugal.</li>
+              <li>Cada blogue diz um tempo diferente — e o peito de frango volta a sair seco.</li>
+              <li>Sem tabela de referência rápida para o frigorífico nem organização por proteína.</li>
+            </ul>
+          </div>
+          <div class="vs-card win">
+            <h3>Guia Cozinha Estaladiça · 12,90 €</h3>
+            <ul class="vs-list good">
+              <li><strong>Consulta em 5 segundos</strong> no telemóvel ou na tabela imprimível do frigorífico.</li>
+              <li><strong>100% em PT-PT</strong> com gramas, °C e ingredientes de Continente, Pingo Doce, Lidl e Mercadona.</li>
+              <li><strong>Graus, minutos e momento de virar testados</strong> para modelos de 3,5 L a 9 L vendidos em Portugal.</li>
+              <li><strong>150 receitas organizadas por família</strong> — menos de 0,09 € por receita, para usar todos os dias.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AMOSTRA REAL DE 1 RECEITA COMPLETA -->
+    <section class="sec alt">
+      <div class="container">
+        <div class="sec-head center">
+          <div class="sec-kicker">Amostra Real do Módulo 2 · Receita #01</div>
+          <h2>Veja exatamente como vem cada receita antes de comprar</h2>
+          <p>Experimente esta receita hoje mesmo na sua air fryer. Todas as 150 receitas do guia seguem esta estrutura direta, sem enrolação.</p>
+        </div>
+
+        <article class="sample-recipe">
+          <div class="sample-head">
+            <h3>Peito de Frango Suculento ao Alho e Limão</h3>
+            <div class="sample-specs">
+              <span class="spec-chip">180 °C</span>
+              <span class="spec-chip">15 min</span>
+              <span class="spec-chip sage">Virar aos 8 min</span>
+              <span class="spec-chip sage">2 porções</span>
+            </div>
+          </div>
+          <div class="sample-body">
+            <div>
+              <h4>Ingredientes</h4>
+              <ul class="sample-ing">
+                <li>2 peitos de frango (aprox. 180 g cada)</li>
+                <li>1 c. sopa de azeite virgem extra</li>
+                <li>Raspa e sumo de ½ limão</li>
+                <li>1 dente de alho bem picado (ou ½ c. chá alho em pó)</li>
+                <li>½ c. chá de pimentão-doce e orégãos</li>
+                <li>Sal fino e pimenta preta q.b.</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Preparação Passo a Passo</h4>
+              <ol class="sample-steps">
+                <li><strong>Seque bem o frango</strong> com papel de cozinha (este passo evita que coza a vapor).</li>
+                <li>Misture o azeite, o limão, o alho, o pimentão-doce, o sal e a pimenta e barre os dois lados.</li>
+                <li>Pré-aqueça a air fryer 3 min a 180 °C. Coloque os peitos sem sobrepor e asse <strong>8 minutos</strong>.</li>
+                <li><strong>Vire aos 8 minutos</strong> e asse mais <strong>7 minutos</strong> (cestos de 3,5 L–4 L: retire 1 min).</li>
+              </ol>
+            </div>
+          </div>
+          <div class="sample-tip">
+            <strong>Dica de Crocância &amp; Suculência:</strong> Retire do cesto e deixe <strong>repousar 3 minutos inteiros</strong> antes de fatiar. O calor residual fecha o ponto (74 °C no centro) e mantém todos os sucos dentro da carne em vez de escorrerem para a tábua.
+          </div>
+        </article>
+
+        <div style="text-align:center; margin-top:26px;">
+          <a class="btn-cta" data-checkout-cta href="https://pay.hotmart.com/Q109175518Y?checkoutMode=10" onclick="trackCheckoutClick()">
+            Quero as 150 Receitas — 12,90 € →
+          </a>
         </div>
       </div>
     </section>
@@ -733,12 +999,12 @@
     <!-- SHOWCASE -->
     <section class="sec">
       <div class="container split">
-        <img src="./assets/pratos.jpg" alt="Mesa com pratos estaladiços preparados na air fryer: salmão, frango, legumes e folhados" />
+        <img src="./assets/pratos.webp" width="720" height="540" loading="lazy" alt="Mesa com pratos estaladiços preparados na air fryer: salmão, frango, legumes e folhados" />
         <div>
           <div class="sec-kicker">Cozinha do Dia a Dia em Portugal</div>
           <h2 style="font-size:clamp(25px,3vw,34px); margin-bottom:14px;">Da entrada ao jantar completo num só cesto</h2>
           <p style="color:var(--muted); margin-bottom:16px;">
-            Esqueça receitas traduzidas com ingredientes impossíveis de encontrar. Todas as 150 receitas da <strong>Cozinha Estaladiça</strong> foram escritas em Português de Portugal para a despensa real de quem faz compras no Continente, Pingo Doce, Lidl ou Mercadona.
+            Todas as 150 receitas da <strong>Cozinha Estaladiça</strong> foram escritas em Português de Portugal para a despensa real de quem faz compras no Continente, Pingo Doce, Lidl ou Mercadona.
           </p>
           <p style="color:var(--muted); margin-bottom:24px;">
             Cada cartão de receita traz em destaque a <strong>temperatura (°C)</strong>, os <strong>minutos exatos</strong> e o <strong>momento de virar ou agitar</strong> — para consultar num relance no telemóvel ou tablet.
@@ -750,9 +1016,8 @@
       </div>
     </section>
 
-
     <!-- INSIDE PREVIEW -->
-    <section class="sec">
+    <section class="sec alt">
       <div class="container">
         <div class="sec-head center">
           <div class="sec-kicker">Veja por dentro do guia</div>
@@ -761,14 +1026,14 @@
         </div>
         <div class="preview-grid">
           <div class="preview-card">
-            <img src="./assets/preview-m1.png" alt="Pré-visualização do Módulo 1: comparativo visual e os 5 erros clássicos na air fryer" loading="lazy" />
+            <img src="./assets/preview-m1.webp" width="720" height="1018" alt="Pré-visualização do Módulo 1: comparativo visual e os 5 erros clássicos na air fryer" loading="lazy" />
             <div class="preview-cap">
               <strong>Módulo 1 · Comparativo visual e os 5 erros clássicos</strong>
               <span>Porque o frango seca a 200 °C e como acertar crosta dourada e interior suculento à primeira.</span>
             </div>
           </div>
           <div class="preview-card">
-            <img src="./assets/preview-tabela.png" alt="Pré-visualização da Tabela Rápida de Graus e Minutos imprimível" loading="lazy" />
+            <img src="./assets/preview-tabela.webp" width="720" height="1018" alt="Pré-visualização da Tabela Rápida de Graus e Minutos imprimível" loading="lazy" />
             <div class="preview-cap">
               <strong>Página 3 · Tabela Rápida de Graus &amp; Minutos (imprimível)</strong>
               <span>Organizada por cores — carnes, peixes, batatas, legumes e ovos com °C, minutos e tempo de virar.</span>
@@ -779,11 +1044,11 @@
     </section>
 
     <!-- MODULES -->
-    <section class="sec alt">
+    <section class="sec">
       <div class="container">
         <div class="sec-head center">
           <div class="sec-kicker">O que recebe na área de acesso</div>
-          <h2>4 Módulos Principais + Bónus de Organização</h2>
+          <h2>4 Módulos Principais + Bónus de Organização &amp; Domínio</h2>
           <p>Ficheiros PDF limpos, bem diagramados e fáceis de ler no telemóvel, tablet, computador ou impressos na cozinha.</p>
         </div>
 
@@ -791,7 +1056,7 @@
           <div class="mod-card">
             <div class="mod-tag">Módulo 1 · Acesso Imediato</div>
             <h3>O Método Graus &amp; Minutos</h3>
-            <p>Porque a comida fica seca ou mole, os 5 erros clássicos, regra do pré-aquecimento, borrifador de azeite e tabela-base por família de ingredientes.</p>
+            <p>Porque a comida fica seca ou mole, os 5 erros clássicos, regra do pré-aquecimento, borrifador de azeite e tabela-base imprimível por família de ingredientes.</p>
           </div>
           <div class="mod-card">
             <div class="mod-tag">Módulo 2 · 55 Receitas</div>
@@ -809,16 +1074,16 @@
             <p>40 receitas de ovos sem tacho, tostas douradas, scones, folhados, camembert assado, pimentos Padrón e petiscos rápidos.</p>
           </div>
           <div class="mod-card bonus" style="grid-column: 1 / -1;">
-            <div class="mod-tag">Bónus Exclusivo</div>
-            <h3>4 Semanas de Menus Rápidos, Lista Económica &amp; Limpeza em 3 Minutos</h3>
-            <p>Quatro semanas completas de jantares de segunda a sexta, lista de compras económica para supermercados em Portugal, guia de acessórios que valem a pena e método de limpeza em 3 minutos sem estragar o antiaderente.</p>
+            <div class="mod-tag">Bónus Exclusivo Incluído</div>
+            <h3>Manual de Rotina, Conversor de Forno, 15 Erros Fatais &amp; Limpeza</h3>
+            <p>4 semanas completas de menus rápidos (segunda a sexta), lista de compras económica + batch prep de 30 min, conversor Forno Tradicional → Air Fryer (20 pratos), diagnóstico dos 15 erros de crocância e guia completo de limpeza em 3 minutos.</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- OFFER BOX -->
-    <section class="sec">
+    <section class="sec alt">
       <div class="container">
         <div class="split" style="margin-bottom:44px;">
           <div>
@@ -831,25 +1096,24 @@
               Pagamento único sem mensalidades, processado em ambiente seguro pela Hotmart (Multibanco, MB WAY, Cartão ou PayPal).
             </p>
           </div>
-          <img src="./assets/mockup.jpg" alt="Guia digital Cozinha Estaladiça aberto num tablet e páginas impressas na bancada da cozinha" />
+          <img src="./assets/mockup.webp" width="720" height="540" loading="lazy" alt="Guia digital Cozinha Estaladiça aberto num tablet e páginas impressas na bancada da cozinha" />
         </div>
 
         <div class="offer-box">
-          <div class="sec-kicker">Oferta de Lançamento · Portugal</div>
-          <h2 style="font-size:clamp(26px,3.2vw,36px);">Coleção Completa Cozinha Estaladiça</h2>
+          <div class="sec-kicker">Coleção Digital Completa · Portugal</div>
+          <h2 style="font-size:clamp(26px,3.2vw,36px);">Cozinha Estaladiça — 150 Receitas</h2>
           <div class="price-row">
-            <span class="price-old">29,00 €</span>
             <span class="price-now">12,90 €</span>
           </div>
-          <div class="price-note">Pagamento único · IVA incluído · Acesso imediato em PDF</div>
+          <div class="price-note">Pagamento único · Menos de 0,09 € por receita · IVA incluído · Acesso imediato em PDF</div>
 
           <ul class="offer-list">
-            <li>Módulo 1 — O Método Graus &amp; Minutos + Tabela-Base</li>
+            <li>Módulo 1 — O Método Graus &amp; Minutos + Tabela Imprimível</li>
             <li>Módulo 2 — 55 Receitas de Carnes e Aves Estaladiças</li>
             <li>Módulo 3 — 55 Receitas de Peixes, Legumes e Acompanhamentos</li>
             <li>Módulo 4 — 40 Receitas de Pequenos-Almoços, Tostas e Entradas</li>
-            <li>Bónus — 4 Semanas de Menus Rápidos, Lista Económica e Limpeza em 3 Min</li>
-            <li>15 dias de garantia incondicional de satisfação</li>
+            <li>Bónus — 4 Semanas de Menus, Conversor de Forno, 15 Erros e Limpeza</li>
+            <li>15 dias de garantia incondicional de satisfação pela Hotmart</li>
           </ul>
 
           <a class="btn-cta" data-checkout-cta href="https://pay.hotmart.com/Q109175518Y?checkoutMode=10" onclick="trackCheckoutClick()">
@@ -865,7 +1129,7 @@
     </section>
 
     <!-- GUARANTEE -->
-    <section class="sec alt">
+    <section class="sec">
       <div class="container">
         <div class="guarantee-box">
           <div class="seal">
@@ -883,7 +1147,7 @@
     </section>
 
     <!-- FAQ -->
-    <section class="sec">
+    <section class="sec alt">
       <div class="container">
         <div class="sec-head center">
           <div class="sec-kicker">Perguntas Frequentes</div>
@@ -892,11 +1156,11 @@
         <div class="faq-list">
           <details class="faq">
             <summary>Como recebo o guia após a compra?</summary>
-            <p>O produto é 100% digital em formato PDF. Assim que o pagamento é confirmado pela Hotmart, recebe automaticamente um e-mail com acesso imediato aos 4 módulos principais. O Bónus de 4 semanas de menus rápidos e limpeza desbloqueia automaticamente no 7.º dia na mesma área de acesso.</p>
+            <p>O produto é 100% digital em formato PDF. Assim que o pagamento é confirmado pela Hotmart, recebe automaticamente um e-mail com acesso imediato aos 4 módulos principais (150 receitas + Tabela Imprimível). Como oferta extra incluída, o Bónus exclusivo de 4 semanas de menus, conversor de forno e limpeza é libertado automaticamente ao 7.º dia na sua área de acesso.</p>
           </details>
           <details class="faq">
             <summary>Funciona com qualquer marca ou tamanho de air fryer?</summary>
-            <p>Sim. Todas as receitas usam graus Celsius (°C) e minutos universais. No Módulo 1 explicamos ainda o pequeno ajuste de 1 a 2 minutos entre cestos compactos (3,5 L–4 L) e modelos maiores (6 L–8 L).</p>
+            <p>Sim. Todas as receitas usam graus Celsius (°C) e minutos universais. No Módulo 1 explicamos ainda o pequeno ajuste de 1 a 2 minutos entre cestos compactos (3,5 L–4 L) e modelos maiores (6 L–9 L).</p>
           </details>
           <details class="faq">
             <summary>Os ingredientes encontram-se facilmente nos supermercados em Portugal?</summary>
@@ -908,7 +1172,7 @@
           </details>
           <details class="faq">
             <summary>Preciso de comprar muitos acessórios para fazer as receitas?</summary>
-            <p>Não. A grande maioria das receitas faz-se diretamente no cesto da sua air fryer. No Bónus D+7 incluímos um guia honesto apenas com 2 ou 3 acessórios económicos opcionais que realmente facilitam a rotina.</p>
+            <p>Não. A grande maioria das receitas faz-se diretamente no cesto da sua air fryer. No Bónus incluído encontra também um guia honesto apenas com 2 ou 3 acessórios económicos opcionais que realmente facilitam a rotina.</p>
           </details>
         </div>
 
@@ -971,7 +1235,7 @@
       </div>
       <p>Estes termos regulam a compra e utilização do guia digital <strong>150 Receitas de Air Fryer com Graus e Minutos Exatos — Cozinha Estaladiça</strong>, disponibilizado em <span data-config="siteDomain">airfryer.claroeditorial.com</span>.</p>
       <h3>Entrega digital</h3>
-      <p>Produto 100% digital em PDF. Após confirmação do pagamento na Hotmart, o acesso aos 4 módulos principais é imediato por e-mail; o bónus de 4 semanas de menus rápidos, lista económica e limpeza em 3 minutos é libertado automaticamente no 7.º dia na mesma área de membros. Não existe envio físico.</p>
+      <p>Produto 100% digital em PDF. Após confirmação do pagamento na Hotmart, o acesso aos 4 módulos principais é imediato por e-mail; o bónus exclusivo de rotina, conversor de forno, 15 erros e limpeza é libertado automaticamente ao 7.º dia na mesma área de membros. Não existe envio físico.</p>
       <h3>Garantia incondicional de 15 dias</h3>
       <p>Dispõe de 15 dias de garantia incondicional a contar da compra. Caso deseje reembolso integral (12,90 €), pode solicitá-lo diretamente na Hotmart dentro desse prazo.</p>
       <h3>Licença pessoal</h3>
@@ -979,8 +1243,8 @@
     </div>
   </div>
 
-    <div class="sticky-cta" data-sticky-cta>
-    <div class="sticky-price"><s>29,00 €</s><strong>12,90 €</strong></div>
+  <div class="sticky-cta" data-sticky-cta>
+    <div class="sticky-price"><small>IVA incluído</small><strong>12,90 €</strong></div>
     <a class="btn-cta" data-checkout-cta href="https://pay.hotmart.com/Q109175518Y?checkoutMode=10" onclick="trackCheckoutClick()">Quero as 150 Receitas →</a>
   </div>
 
@@ -995,7 +1259,7 @@
         if (cfg.supportEmail) el.setAttribute("href", "mailto:" + cfg.supportEmail);
       });
 
-      /* Aplica SITE_CONFIG.checkoutUrl aos 4 CTAs e repassa UTMs + fbclid preservando ?checkoutMode=10 com um único '?' */
+      /* Repassa UTMs + fbclid para todos os CTAs preservando ?checkoutMode=10 com único '?' */
       var incoming = new URLSearchParams(window.location.search);
       document.querySelectorAll("a[data-checkout-cta]").forEach(function (link) {
         var baseHref = cfg.checkoutUrl || link.getAttribute("href");
