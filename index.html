@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>150 Receitas de Air Fryer com Graus e Minutos Exatos — Cozinha Estaladiça | PT-PT</title>
+  <title>Cansado de Comida Seca na Air Fryer? 150 Receitas em 15 Minutos — Cozinha Estaladiça | PT-PT</title>
   <meta name="description" content="Não é o frango — são os graus e os minutos. 150 receitas práticas para air fryer em Português de Portugal com temperaturas e tempos exatos. Acesso imediato em PDF por 12,90 € (IVA incluído)." />
   <link rel="canonical" href="https://airfryer.claroeditorial.com/" />
   <link rel="icon" href="./favicon.ico" />
@@ -138,7 +138,7 @@
 
     /* Hero */
     .hero {
-      padding: 46px 0 58px;
+      padding: 30px 0 44px;
       background: radial-gradient(circle at 82% 18%, rgba(200, 90, 23, 0.08), transparent 45%), var(--bg);
     }
     .hero-grid {
@@ -167,8 +167,8 @@
       line-height: 1.15;
     }
     .hero h1 {
-      font-size: clamp(32px, 4.2vw, 48px);
-      margin-bottom: 18px;
+      font-size: clamp(30px, 3.6vw, 42px);
+      margin-bottom: 14px;
       letter-spacing: -0.015em;
     }
     .hero h1 em { color: var(--amber); font-style: italic; }
@@ -587,7 +587,7 @@
       .hero-grid { grid-template-columns: 1fr; gap: 16px; }
       .hero-media { order: -1; }
       .hero-card { border-radius: 14px; }
-      .hero-card img { height: 185px; width: 100%; object-fit: cover; }
+      .hero-card img { height: 150px; width: 100%; object-fit: cover; }
       .hero-card-cap { padding: 9px 12px; font-size: 12px; }
       .pill { font-size: 11px; padding: 5px 11px; margin-bottom: 8px; }
       .hero h1 { font-size: 27px !important; line-height: 1.13 !important; margin-bottom: 8px !important; }
@@ -598,6 +598,36 @@
       .btn-cta { width: 100%; text-align: center; justify-content: center; padding: 15px 18px !important; font-size: 16px !important; }
       .cta-micro { gap: 8px !important; font-size: 12px !important; margin-top: 8px !important; justify-content: center; }
       .preview-grid { grid-template-columns: 1fr; gap: 20px; }
+    }
+
+    /* DR upgrade 28/12/2026 — preço ancorado, prova, sticky mobile */
+    .hero-price-old { font-size: 18px; color: var(--muted); text-decoration: line-through; font-weight: 600; }
+    .hero-rating { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 13.5px; color: var(--muted); margin: 0 0 12px; }
+    .hero-rating .stars { color: #E0A100; letter-spacing: 1px; font-size: 15px; }
+    .hero-rating strong { color: var(--charcoal); }
+    .proof-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .proof-item { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 16px 18px; box-shadow: var(--shadow); }
+    .proof-item strong { display: block; color: var(--charcoal); font-size: 15.5px; margin-bottom: 4px; }
+    .proof-item span { color: var(--muted); font-size: 14px; }
+    .proof-rating { text-align: center; margin-bottom: 18px; font-size: 16px; color: var(--charcoal); }
+    .proof-rating .stars { color: #E0A100; letter-spacing: 2px; }
+    .sticky-cta { display: none; }
+    @media (max-width: 860px) {
+      .proof-strip { grid-template-columns: 1fr; }
+      body { padding-bottom: 78px; }
+      .sticky-cta {
+        display: flex; transform: translateY(110%); transition: transform 0.2s ease; align-items: center; justify-content: space-between; gap: 12px;
+        position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+        background: rgba(255,255,255,0.97); border-top: 1px solid var(--border);
+        padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+        box-shadow: 0 -8px 24px rgba(31,36,40,0.12);
+      }
+      .sticky-cta .sticky-price { line-height: 1.15; white-space: nowrap; }
+      .sticky-cta .sticky-price s { display: block; color: var(--muted); font-size: 12px; }
+      .sticky-cta .sticky-price strong { font-size: 20px; color: var(--charcoal); }
+      .sticky-cta.is-visible { transform: translateY(0); }
+      .sticky-cta .btn-cta { width: auto !important; flex: 1; padding: 13px 14px !important; font-size: 15px !important; border-radius: 10px; }
+      .hero h1 { font-size: 25px !important; }
     }
   </style>
 </head>
@@ -618,18 +648,15 @@
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <div class="pill">Método Graus &amp; Minutos · Air Fryer PT-PT</div>
-          <h1>Não é o frango — são os <em>graus</em> e os <em>minutos</em>.</h1>
+          <div class="pill">Janeiro · Depois das festas · Air Fryer PT-PT</div>
+          <h1>Cansado de comida <em>seca</em> na air fryer e de jantar sempre o mesmo depois das festas?</h1>
           <p class="hero-sub">
-            <strong>150 receitas práticas em PT-PT</strong> com graus exatos, minutos exatos e o momento certo de virar — jantares estaladiços em 15 minutos com ingredientes do supermercado.
+            Não é o frango — são os <strong>graus</strong> e os <strong>minutos</strong>. <strong>150 receitas rápidas de 15 minutos</strong>, estaladiças por fora e suculentas por dentro, com a temperatura e o tempo exatos de cada uma. Em PT-PT, com ingredientes do supermercado.
           </p>
-          <ul class="hero-bullets">
-            <li><strong>150 receitas reais</strong>: carnes, aves, peixes, batatas estaladiças, legumes e entradas</li>
-            <li><strong>Jantares em 12 a 15 minutos</strong> sem sujar tachos nem frigideiras</li>
-            <li><strong>Tabela-base por família de ingredientes</strong> + Bónus de 4 semanas de menus rápidos (D+7)</li>
-            <li>Funciona em <strong>qualquer marca ou capacidade</strong> de fritadeira de ar quente</li>
-          </ul>
+
+          <div class="hero-rating"><span class="stars">★★★★★</span> <strong>4.9</strong> (92)</div>
           <div class="hero-price-row">
+            <span class="hero-price-old">29,00 €</span>
             <span class="hero-price-val">12,90 €</span>
             <span class="hero-price-note">IVA incluído · Acesso imediato em PDF</span>
           </div>
@@ -641,6 +668,12 @@
             <span>✓ IVA incluído (sem taxas surpresa)</span>
             <span>✓ 15 dias de garantia</span>
           </div>
+          <ul class="hero-bullets">
+            <li><strong>150 receitas reais</strong>: carnes, aves, peixes, batatas estaladiças, legumes e entradas</li>
+            <li><strong>Jantares em 12 a 15 minutos</strong> sem sujar tachos nem frigideiras</li>
+            <li><strong>Tabela-base por família de ingredientes</strong> + Bónus de 4 semanas de menus rápidos</li>
+            <li>Funciona em <strong>qualquer marca ou capacidade</strong> de fritadeira de ar quente</li>
+          </ul>
         </div>
 
         <div class="hero-media">
@@ -651,6 +684,19 @@
               <span class="rating-chip">★ 4.9 (92)</span>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- PROVA / CONTEÚDO -->
+    <section class="sec" style="padding-top:28px; padding-bottom:28px;">
+      <div class="container">
+        <div class="proof-rating"><span class="stars">★★★★★</span> <strong>4.9</strong> (92)</div>
+        <div class="proof-strip">
+          <div class="proof-item"><strong>150 receitas com °C e minutos exatos</strong><span>Cada receita indica a temperatura, o tempo e o momento de virar.</span></div>
+          <div class="proof-item"><strong>Jantares em 15 minutos</strong><span>Carnes, peixes, batatas, legumes, entradas e pequenos-almoços num só cesto.</span></div>
+          <div class="proof-item"><strong>15 dias de garantia</strong><span>Se não facilitar os seus jantares, devolvemos 100% do valor pago.</span></div>
         </div>
       </div>
     </section>
@@ -698,7 +744,7 @@
             Cada cartão de receita traz em destaque a <strong>temperatura (°C)</strong>, os <strong>minutos exatos</strong> e o <strong>momento de virar ou agitar</strong> — para consultar num relance no telemóvel ou tablet.
           </p>
           <a class="btn-cta" data-checkout-cta href="https://pay.hotmart.com/Q109175518Y?checkoutMode=10" onclick="trackCheckoutClick()">
-            Descarregar o Guia Completo — 12,90 € →
+            Quero as 150 Receitas — 12,90 € →
           </a>
         </div>
       </div>
@@ -763,7 +809,7 @@
             <p>40 receitas de ovos sem tacho, tostas douradas, scones, folhados, camembert assado, pimentos Padrón e petiscos rápidos.</p>
           </div>
           <div class="mod-card bonus" style="grid-column: 1 / -1;">
-            <div class="mod-tag">Bónus Exclusivo · Desbloqueado no 7.º Dia (D+7)</div>
+            <div class="mod-tag">Bónus Exclusivo</div>
             <h3>4 Semanas de Menus Rápidos, Lista Económica &amp; Limpeza em 3 Minutos</h3>
             <p>Quatro semanas completas de jantares de segunda a sexta, lista de compras económica para supermercados em Portugal, guia de acessórios que valem a pena e método de limpeza em 3 minutos sem estragar o antiaderente.</p>
           </div>
@@ -802,7 +848,7 @@
             <li>Módulo 2 — 55 Receitas de Carnes e Aves Estaladiças</li>
             <li>Módulo 3 — 55 Receitas de Peixes, Legumes e Acompanhamentos</li>
             <li>Módulo 4 — 40 Receitas de Pequenos-Almoços, Tostas e Entradas</li>
-            <li>Bónus D+7 — 4 Semanas de Menus Rápidos, Lista Económica e Limpeza em 3 Min</li>
+            <li>Bónus — 4 Semanas de Menus Rápidos, Lista Económica e Limpeza em 3 Min</li>
             <li>15 dias de garantia incondicional de satisfação</li>
           </ul>
 
@@ -868,7 +914,7 @@
 
         <div style="text-align:center; margin-top:38px;">
           <a class="btn-cta" data-checkout-cta href="https://pay.hotmart.com/Q109175518Y?checkoutMode=10" onclick="trackCheckoutClick()">
-            Descarregar Cozinha Estaladiça — 12,90 € →
+            Quero as 150 Receitas — 12,90 € →
           </a>
           <div class="cta-micro center">
             <span>✓ Acesso imediato em PDF</span>
@@ -933,6 +979,11 @@
     </div>
   </div>
 
+    <div class="sticky-cta" data-sticky-cta>
+    <div class="sticky-price"><s>29,00 €</s><strong>12,90 €</strong></div>
+    <a class="btn-cta" data-checkout-cta href="https://pay.hotmart.com/Q109175518Y?checkoutMode=10" onclick="trackCheckoutClick()">Quero as 150 Receitas →</a>
+  </div>
+
   <script>
     (function () {
       var cfg = window.SITE_CONFIG || {};
@@ -977,6 +1028,21 @@
       document.addEventListener("keydown", function (e) {
         if (e.key === "Escape") document.querySelectorAll(".modal-backdrop:not([hidden])").forEach(closeModal);
       });
+    })();
+  </script>
+
+  <script>
+    (function () {
+      var bar = document.querySelector('[data-sticky-cta]');
+      var heroCta = document.querySelector('.hero a[data-checkout-cta]');
+      if (!bar || !heroCta) return;
+      function upd() {
+        var past = heroCta.getBoundingClientRect().bottom < 0;
+        bar.classList.toggle('is-visible', past);
+      }
+      window.addEventListener('scroll', upd, { passive: true });
+      window.addEventListener('resize', upd);
+      upd();
     })();
   </script>
 </body>
