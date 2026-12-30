@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Não é o Frango — São os Graus e os Minutos | 150 Receitas de Air Fryer PT-PT — Cozinha Estaladiça</title>
-  <meta name="description" content="Não é o frango — são os graus e os minutos. 150 receitas práticas para air fryer em Português de Portugal com temperaturas e tempos exatos. Acesso imediato em PDF por 12,90 € (IVA incluído)." />
+  <title>Clássicos Portugueses Estaladiços na Air Fryer | 150 Receitas PT-PT — Cozinha Estaladiça</title>
+  <meta name="description" content="Pastéis de bacalhau, bacalhau com broa, fêveras à portuguesa e batatas douradas na air fryer sem fritar em óleo. 150 receitas em Português de Portugal com graus e minutos exatos. 12,90 € (IVA incluído)." />
   <link rel="canonical" href="https://airfryer.claroeditorial.com/" />
   <link rel="icon" href="./favicon.ico" />
 
@@ -12,18 +12,16 @@
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="pt_PT" />
   <meta property="og:site_name" content="Cozinha Estaladiça · Claro Editorial" />
-  <meta property="og:title" content="Não é o Frango — São os Graus e os Minutos | 150 Receitas de Air Fryer (PT-PT)" />
-  <meta property="og:description" content="Carnes suculentas, batatas verdadeiramente estaladiças e jantares em 15 minutos com ingredientes do supermercado. Acesso imediato em PDF por 12,90 €." />
+  <meta property="og:title" content="Clássicos Portugueses Estaladiços na Air Fryer | 150 Receitas (PT-PT)" />
+  <meta property="og:description" content="Pastéis de bacalhau, bacalhau com broa, fêveras e batatas douradas com graus e minutos exatos. Acesso imediato em PDF por 12,90 € (IVA incluído)." />
   <meta property="og:url" content="https://airfryer.claroeditorial.com/" />
-  <meta property="og:image" content="https://airfryer.claroeditorial.com/assets/og-image.jpg" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
+  <meta property="og:image" content="https://airfryer.claroeditorial.com/assets/hero-classicos.webp" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:image" content="https://airfryer.claroeditorial.com/assets/og-image.jpg" />
+  <meta name="twitter:image" content="https://airfryer.claroeditorial.com/assets/hero-classicos.webp" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
 
   <script src="./config.js"></script>
   <script>
@@ -38,6 +36,12 @@
         document,'script','https://connect.facebook.net/en_US/fbevents.js');
         fbq('init', PIXEL_ID);
         fbq('track', 'PageView');
+        fbq('track', 'ViewContent', {
+          value: cfg.priceEur || 12.9,
+          currency: 'EUR',
+          content_name: '150 Receitas de Air Fryer — Cozinha Estaladiça',
+          content_type: 'product'
+        });
       }
       window.trackCheckoutClick = function () {
         if (typeof window.fbq === 'function') {
@@ -54,398 +58,570 @@
 
   <style>
     :root {
-      --bg: #FAF6F0;
-      --bg-alt: #F2EAE0;
-      --surface: #FFFFFF;
-      --charcoal: #1F2428;
-      --charcoal-soft: #2E353B;
-      --amber: #C85A17;
-      --amber-dark: #A3460E;
+      --cream: #FAF6F0;
+      --cream-2: #F2EAE0;
+      --charcoal: #1B2024;
+      --ink: #1E2428;
+      --muted: #454E55;
+      --amber: #C45212;
+      --amber-dark: #9E3F0A;
       --amber-soft: #FDF0E6;
-      --sage: #3B5E42;
-      --sage-soft: #ECF3ED;
-      --danger: #9B2C2C;
-      --danger-soft: #FDF2F2;
-      --gold: #D99126;
-      --ink: #1F2428;
-      --muted: #555D63;
-      --border: #E5DCD0;
-      --shadow: 0 14px 34px rgba(31, 36, 40, 0.08);
+      --sage: #2C5234;
+      --sage-soft: #EBF4ED;
+      --border: #DFD4C5;
+      --white: #FFFFFF;
+      --radius: 16px;
+      --shadow: 0 10px 30px rgba(27, 32, 36, 0.08);
     }
+
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      background: var(--bg);
       color: var(--ink);
-      line-height: 1.6;
-      font-size: 16px;
+      background: var(--cream);
+      font-size: 18px;
+      line-height: 1.65;
       -webkit-font-smoothing: antialiased;
     }
-    img { max-width: 100%; display: block; }
-    a { color: var(--amber); }
 
+    h1, h2, h3 {
+      font-family: 'Playfair Display', Georgia, serif;
+      color: var(--charcoal);
+      line-height: 1.18;
+      letter-spacing: -0.01em;
+    }
+
+    img { max-width: 100%; height: auto; display: block; }
     .container { width: 100%; max-width: 1080px; margin: 0 auto; padding: 0 20px; }
 
-    /* Top bar */
+    /* TOPBAR */
     .topbar {
       background: var(--charcoal);
-      color: #FAF6F0;
-      font-size: 13px;
+      color: #F4EDE4;
       text-align: center;
-      padding: 8px 14px;
-      letter-spacing: 0.015em;
+      font-size: 14.5px;
+      padding: 10px 14px;
+      letter-spacing: 0.01em;
     }
-    .topbar strong { color: #F5C37E; }
+    .topbar strong { color: #F7C983; }
 
-    /* Header */
-    header.site-header {
-      padding: 14px 0;
+    /* HEADER */
+    .site-header {
+      background: var(--white);
       border-bottom: 1px solid var(--border);
-      background: rgba(250, 246, 240, 0.94);
-      backdrop-filter: blur(8px);
-      position: sticky;
-      top: 0;
-      z-index: 20;
+      padding: 14px 0;
     }
     .header-inner {
       display: flex;
-      align-items: center;
       justify-content: space-between;
-      gap: 16px;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
     }
     .brand {
-      display: flex;
-      align-items: center;
-      gap: 9px;
+      font-family: 'Playfair Display', Georgia, serif;
       font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      font-size: 13px;
+      font-size: 22px;
       color: var(--charcoal);
       text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
     }
     .brand-dot {
-      width: 11px;
-      height: 11px;
+      width: 10px;
+      height: 10px;
       border-radius: 50%;
       background: var(--amber);
-      box-shadow: 0 0 0 4px var(--amber-soft);
     }
     .header-tag {
-      font-size: 13px;
+      font-size: 14px;
+      font-weight: 600;
       color: var(--muted);
-      font-weight: 500;
     }
 
-    /* Hero */
+    /* HERO */
     .hero {
-      padding: 32px 0 44px;
-      background: radial-gradient(circle at 82% 18%, rgba(200, 90, 23, 0.08), transparent 45%), var(--bg);
+      padding: 36px 0 44px;
+      background: linear-gradient(180deg, #FFFFFF 0%, var(--cream) 100%);
     }
     .hero-grid {
       display: grid;
       grid-template-columns: 1.06fr 0.94fr;
-      gap: 38px;
-      align-items: center;
+      gap: 36px;
+      align-items: start;
     }
     .pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
+      display: inline-block;
       background: var(--amber-soft);
       color: var(--amber-dark);
-      font-size: 12px;
       font-weight: 700;
-      letter-spacing: 0.07em;
-      text-transform: uppercase;
-      padding: 6px 13px;
+      font-size: 14px;
+      padding: 7px 14px;
       border-radius: 999px;
       margin-bottom: 14px;
-    }
-    h1, h2, h3 {
-      font-family: 'Playfair Display', Georgia, serif;
-      color: var(--charcoal);
-      line-height: 1.14;
+      border: 1px solid #F0CFB8;
     }
     .hero h1 {
-      font-size: clamp(30px, 3.8vw, 44px);
-      margin-bottom: 14px;
-      letter-spacing: -0.015em;
+      font-size: clamp(31px, 4.2vw, 48px);
+      margin-bottom: 16px;
     }
-    .hero h1 em { color: var(--amber); font-style: italic; }
+    .hero h1 em {
+      color: var(--amber);
+      font-style: italic;
+    }
     .hero-sub {
-      font-size: 17px;
+      font-size: 19px;
       color: var(--muted);
-      margin-bottom: 18px;
-      max-width: 540px;
+      margin-bottom: 20px;
+      line-height: 1.6;
     }
-    .hero-price-row {
+    .hero-sub strong { color: var(--charcoal); }
+
+    /* HERO PRICE ANCHOR */
+    .hero-price-box {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 18px;
+      margin-bottom: 18px;
       display: flex;
-      align-items: baseline;
       flex-wrap: wrap;
-      gap: 10px;
-      margin: 0 0 16px;
+      align-items: baseline;
+      gap: 10px 14px;
+    }
+    .price-old {
+      font-size: 17px;
+      color: #6B747B;
+      text-decoration: line-through;
+      font-weight: 600;
     }
     .hero-price-val {
-      font-size: 30px;
+      font-size: 32px;
       font-weight: 800;
       color: var(--charcoal);
-      letter-spacing: -0.02em;
+      line-height: 1;
     }
     .hero-price-note {
+      font-size: 15px;
+      color: var(--sage);
+      font-weight: 700;
+    }
+    .hero-price-basis {
+      width: 100%;
       font-size: 13.5px;
       color: var(--muted);
-      font-weight: 500;
+      line-height: 1.4;
     }
+
+    /* CTA BUTTON */
+    .btn-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      max-width: 470px;
+      min-height: 60px;
+      padding: 16px 24px;
+      background: var(--amber);
+      color: #FFFFFF;
+      font-size: 19px;
+      font-weight: 800;
+      text-decoration: none;
+      border-radius: 14px;
+      box-shadow: 0 8px 22px rgba(196, 82, 18, 0.28);
+      transition: background 0.15s ease, transform 0.15s ease;
+      text-align: center;
+      line-height: 1.25;
+    }
+    .btn-cta:hover { background: var(--amber-dark); transform: translateY(-1px); }
+
+    .cta-micro {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      margin-top: 12px;
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    .cta-micro.center { justify-content: center; }
+
+    /* PAYMENT BADGES (PT) */
+    .pay-badges {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-top: 14px;
+      margin-bottom: 18px;
+    }
+    .pay-badges.center { justify-content: center; }
+    .pay-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 11px;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--charcoal);
+    }
+    .pay-pill .dot-mb { width: 9px; height: 9px; border-radius: 2px; background: #005CA9; }
+    .pay-pill .dot-mbway { width: 9px; height: 9px; border-radius: 50%; background: #D71920; }
+    .pay-pill .dot-card { width: 9px; height: 9px; border-radius: 2px; background: #2C5234; }
+
     .hero-bullets {
       list-style: none;
-      margin-top: 20px;
+      margin-top: 14px;
       display: grid;
-      gap: 8px;
+      gap: 10px;
+      font-size: 16.5px;
     }
     .hero-bullets li {
-      padding-left: 24px;
       position: relative;
-      font-size: 15px;
-      color: var(--ink);
+      padding-left: 26px;
     }
     .hero-bullets li::before {
       content: "✓";
       position: absolute;
       left: 0;
+      top: 0;
       color: var(--sage);
       font-weight: 800;
+      font-size: 18px;
     }
-    .btn-cta {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      background: var(--amber);
-      color: #FFFFFF !important;
-      text-decoration: none;
-      font-weight: 700;
-      font-size: 17px;
-      padding: 16px 28px;
-      border-radius: 12px;
-      box-shadow: 0 12px 26px rgba(200, 90, 23, 0.28);
-      transition: transform 0.15s ease, background 0.15s ease;
-    }
-    .btn-cta:hover { background: var(--amber-dark); transform: translateY(-1px); }
-    .cta-micro {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 11px;
-      font-size: 13px;
-      color: var(--muted);
-    }
-    .cta-micro.center { justify-content: center; }
 
-    /* Hero visual comparative (seco vs. suculento) */
-    .hero-media { position: relative; }
-    .compare-hero {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-      background: var(--surface);
+    /* HERO MEDIA + QUICK DEGREES TABLE */
+    .hero-media {
+      background: var(--white);
       border: 1px solid var(--border);
       border-radius: 18px;
-      padding: 10px;
+      overflow: hidden;
       box-shadow: var(--shadow);
     }
-    .compare-pane {
-      position: relative;
-      border-radius: 12px;
-      overflow: hidden;
-      background: #1F2428;
-    }
-    .compare-pane img {
+    .hero-media img {
       width: 100%;
-      aspect-ratio: 1 / 1;
+      aspect-ratio: 4 / 3;
       object-fit: cover;
-      display: block;
     }
-    .compare-tag {
-      position: absolute;
-      left: 8px;
-      right: 8px;
-      bottom: 8px;
-      padding: 7px 9px;
-      border-radius: 8px;
-      font-size: 12px;
-      line-height: 1.25;
-      font-weight: 700;
-      color: #FFFFFF;
-      backdrop-filter: blur(4px);
+    .quick-table {
+      padding: 16px 18px 18px;
+      background: var(--white);
     }
-    .compare-tag.bad { background: rgba(155, 44, 44, 0.90); }
-    .compare-tag.good { background: rgba(59, 94, 66, 0.92); }
-    .compare-tag span { display: block; font-weight: 500; font-size: 11px; opacity: 0.95; }
-
-    .hero-card-cap {
-      padding: 16px 20px;
+    .quick-table-title {
+      font-size: 14px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--amber-dark);
+      margin-bottom: 10px;
+    }
+    .quick-rows {
+      display: grid;
+      gap: 8px;
+    }
+    .quick-row {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 12px;
-      font-size: 13.5px;
-      color: var(--muted);
+      gap: 10px;
+      padding: 9px 12px;
+      background: var(--cream);
+      border-radius: 10px;
+      font-size: 15.5px;
     }
-    .hero-card-cap strong { color: var(--charcoal); }
-    .rating-chip {
-      background: var(--sage-soft);
-      color: var(--sage);
-      font-weight: 700;
-      font-size: 12.5px;
-      padding: 5px 11px;
-      border-radius: 999px;
+    .quick-row strong { color: var(--charcoal); }
+    .quick-badge {
+      background: #FFEC78;
+      color: #111;
+      font-weight: 800;
+      font-size: 14.5px;
+      padding: 4px 10px;
+      border-radius: 8px;
       white-space: nowrap;
     }
 
-    /* Sections */
-    .sec { padding: 64px 0; }
-    .sec.alt { background: var(--bg-alt); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
-    .sec-head { margin-bottom: 34px; max-width: 720px; }
+    /* SECTIONS */
+    .sec { padding: 54px 0; }
+    .sec.alt { background: var(--white); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .sec-head { max-width: 760px; margin-bottom: 32px; }
     .sec-head.center { margin-left: auto; margin-right: auto; text-align: center; }
     .sec-kicker {
-      font-size: 12.5px;
-      font-weight: 700;
-      letter-spacing: 0.14em;
+      font-size: 14px;
+      font-weight: 800;
       text-transform: uppercase;
-      color: var(--amber);
-      margin-bottom: 10px;
+      letter-spacing: 0.08em;
+      color: var(--amber-dark);
+      margin-bottom: 8px;
     }
-    .sec-head h2 { font-size: clamp(26px, 3.2vw, 36px); margin-bottom: 12px; }
-    .sec-head p { color: var(--muted); font-size: 16.5px; }
+    .sec-head h2 {
+      font-size: clamp(26px, 3.4vw, 38px);
+      margin-bottom: 12px;
+    }
+    .sec-head p {
+      font-size: 18px;
+      color: var(--muted);
+    }
 
-    /* Pain vs Method */
-    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-    .card {
-      background: var(--surface);
+    /* PROOF STRIP */
+    .proof-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    .proof-item {
+      background: var(--white);
       border: 1px solid var(--border);
-      border-radius: 16px;
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+    .proof-item strong {
+      display: block;
+      font-size: 17px;
+      color: var(--charcoal);
+      margin-bottom: 6px;
+    }
+    .proof-item span {
+      font-size: 15.5px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    /* 3 CARDS */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .card {
+      background: var(--cream);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
       padding: 24px;
-      box-shadow: 0 6px 18px rgba(31, 36, 40, 0.04);
     }
     .card-icon {
-      width: 40px;
-      height: 40px;
+      width: 38px;
+      height: 38px;
       border-radius: 10px;
-      background: var(--amber-soft);
-      color: var(--amber-dark);
+      background: var(--amber);
+      color: #FFFFFF;
+      font-weight: 800;
+      font-size: 18px;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      font-weight: 800;
-      font-size: 18px;
       margin-bottom: 14px;
     }
-    .card h3 { font-size: 20px; margin-bottom: 9px; }
-    .card p { font-size: 14.8px; color: var(--muted); }
+    .card h3 { font-size: 21px; margin-bottom: 10px; }
+    .card p { font-size: 16.5px; color: var(--muted); }
 
-    /* Showcase split */
+    /* VS GRID */
+    .vs-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+    }
+    .vs-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+    }
+    .vs-card.win {
+      border: 2px solid var(--sage);
+      background: #F8FBF8;
+    }
+    .vs-card h3 { font-size: 22px; margin-bottom: 16px; }
+    .vs-list { list-style: none; display: grid; gap: 12px; font-size: 16.5px; }
+    .vs-list li { padding-left: 26px; position: relative; }
+    .vs-list.bad li::before { content: "✗"; position: absolute; left: 0; color: #B23A3A; font-weight: 800; }
+    .vs-list.good li::before { content: "✓"; position: absolute; left: 0; color: var(--sage); font-weight: 800; }
+
+    /* SAMPLE RECIPE */
+    .sample-recipe {
+      background: var(--cream);
+      border: 2px solid var(--border);
+      border-radius: 18px;
+      overflow: hidden;
+      max-width: 880px;
+      margin: 0 auto;
+    }
+    .sample-head {
+      background: var(--charcoal);
+      color: #FFFFFF;
+      padding: 22px 26px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .sample-head h3 { color: #FFFFFF; font-size: 24px; }
+    .sample-specs { display: flex; flex-wrap: wrap; gap: 8px; }
+    .spec-chip {
+      background: #FFEC78;
+      color: #111;
+      font-weight: 800;
+      font-size: 15px;
+      padding: 6px 12px;
+      border-radius: 8px;
+    }
+    .spec-chip.sage { background: #DDF0E1; color: #1B4223; }
+    .sample-body {
+      padding: 26px;
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 26px;
+    }
+    .sample-body h4 {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--amber-dark);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 12px;
+    }
+    .sample-ing, .sample-steps { padding-left: 20px; display: grid; gap: 10px; font-size: 16.5px; }
+    .sample-tip {
+      background: var(--sage-soft);
+      border-top: 1px solid #C6DEC9;
+      padding: 18px 26px;
+      font-size: 16px;
+      color: #1E3A24;
+    }
+
+    /* SPLIT */
     .split {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 36px;
       align-items: center;
     }
-    .split img {
-      border-radius: 18px;
-      border: 1px solid var(--border);
-      box-shadow: var(--shadow);
-      width: 100%;
-      aspect-ratio: 4 / 3;
-      object-fit: cover;
-    }
+    .split img { border-radius: 16px; border: 1px solid var(--border); box-shadow: var(--shadow); }
 
-    /* Modules list */
-    .modules-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    /* PREVIEW GRID */
+    .preview-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+    .preview-card {
+      background: var(--cream);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+    }
+    .preview-card img { width: 100%; border-bottom: 1px solid var(--border); }
+    .preview-cap { padding: 18px 20px; }
+    .preview-cap strong { display: block; font-size: 17px; margin-bottom: 6px; color: var(--charcoal); }
+    .preview-cap span { font-size: 15.5px; color: var(--muted); }
+
+    /* MODULES */
+    .modules-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
     .mod-card {
-      background: var(--surface);
+      background: var(--white);
       border: 1px solid var(--border);
-      border-left: 4px solid var(--amber);
-      border-radius: 14px;
-      padding: 22px;
+      border-radius: var(--radius);
+      padding: 24px;
     }
-    .mod-card.bonus { border-left-color: var(--sage); background: #F7FBF8; }
+    .mod-card.bonus {
+      background: var(--amber-soft);
+      border-color: #EBC3A3;
+      grid-column: 1 / -1;
+    }
     .mod-tag {
-      font-size: 11.5px;
-      font-weight: 700;
-      letter-spacing: 0.1em;
+      display: inline-block;
+      font-size: 13.5px;
+      font-weight: 800;
       text-transform: uppercase;
+      letter-spacing: 0.05em;
       color: var(--amber-dark);
-      margin-bottom: 6px;
+      margin-bottom: 8px;
     }
-    .mod-card.bonus .mod-tag { color: var(--sage); }
-    .mod-card h3 { font-size: 19px; margin-bottom: 7px; }
-    .mod-card p { font-size: 14.5px; color: var(--muted); }
+    .mod-card h3 { font-size: 22px; margin-bottom: 10px; }
+    .mod-card p { font-size: 16.5px; color: var(--muted); }
 
-    /* Offer Box */
+    /* OFFER BOX */
     .offer-box {
-      max-width: 720px;
-      margin: 0 auto;
-      background: var(--surface);
+      background: var(--cream);
       border: 2px solid var(--amber);
       border-radius: 22px;
-      padding: 38px 30px;
+      padding: 36px 32px;
+      max-width: 720px;
+      margin: 0 auto;
       text-align: center;
       box-shadow: var(--shadow);
     }
-    .price-row {
-      margin: 18px 0 8px;
-      display: flex;
-      align-items: baseline;
-      justify-content: center;
-      gap: 14px;
+    .value-stack {
+      text-align: left;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 22px;
+      margin: 22px 0;
+      display: grid;
+      gap: 11px;
+      font-size: 16.5px;
     }
-    .price-old { font-size: 20px; color: var(--muted); text-decoration: line-through; }
+    .value-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      border-bottom: 1px dashed var(--border);
+      padding-bottom: 9px;
+    }
+    .value-row:last-child { border-bottom: none; padding-bottom: 0; font-weight: 800; color: var(--charcoal); }
+    .value-row .v-price { white-space: nowrap; color: var(--muted); font-weight: 600; }
+    .price-row {
+      display: flex;
+      justify-content: center;
+      align-items: baseline;
+      gap: 14px;
+      margin: 14px 0 6px;
+    }
+    .price-strike {
+      font-size: 22px;
+      color: #6B747B;
+      text-decoration: line-through;
+      font-weight: 600;
+    }
     .price-now {
-      font-family: 'Playfair Display', Georgia, serif;
-      font-size: 48px;
-      font-weight: 700;
+      font-size: 46px;
+      font-weight: 800;
       color: var(--charcoal);
       line-height: 1;
     }
-    .price-note { font-size: 13.5px; color: var(--muted); margin-bottom: 22px; }
-    .offer-list {
-      text-align: left;
-      max-width: 530px;
-      margin: 0 auto 26px;
-      list-style: none;
-    }
-    .offer-list li {
-      padding: 8px 0 8px 28px;
-      position: relative;
-      border-bottom: 1px dashed var(--border);
-      font-size: 15px;
-    }
-    .offer-list li::before {
-      content: "✓";
-      position: absolute;
-      left: 0;
+    .price-note {
+      font-size: 16px;
       color: var(--sage);
-      font-weight: 800;
+      font-weight: 700;
+      margin-bottom: 22px;
     }
 
-    /* Guarantee */
+    /* GUARANTEE */
     .guarantee-box {
-      display: grid;
-      grid-template-columns: 110px 1fr;
-      gap: 24px;
+      display: flex;
       align-items: center;
-      background: var(--sage-soft);
-      border: 1px solid #C8DEC9;
+      gap: 28px;
+      background: var(--white);
+      border: 1px solid var(--border);
       border-radius: 18px;
-      padding: 28px;
-      max-width: 820px;
+      padding: 30px;
+      max-width: 860px;
       margin: 0 auto;
     }
     .seal {
-      width: 100px;
-      height: 100px;
+      flex: 0 0 112px;
+      height: 112px;
       border-radius: 50%;
       background: var(--sage);
       color: #FFFFFF;
@@ -454,24 +630,21 @@
       align-items: center;
       justify-content: center;
       text-align: center;
-      font-weight: 700;
-      line-height: 1.1;
-      border: 4px solid #FAF6F0;
-      box-shadow: 0 6px 18px rgba(59, 94, 66, 0.22);
     }
-    .seal strong { font-size: 28px; font-family: 'Playfair Display', Georgia, serif; }
-    .seal span { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; }
+    .seal strong { font-size: 38px; line-height: 1; }
+    .seal span { font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
 
     /* FAQ */
-    .faq-list { max-width: 780px; margin: 0 auto; display: grid; gap: 12px; }
-    details.faq {
-      background: var(--surface);
+    .faq-list { max-width: 820px; margin: 0 auto; display: grid; gap: 14px; }
+    .faq {
+      background: var(--cream);
       border: 1px solid var(--border);
       border-radius: 14px;
       padding: 18px 22px;
     }
-    details.faq summary {
-      font-weight: 600;
+    .faq summary {
+      font-weight: 700;
+      font-size: 18px;
       cursor: pointer;
       color: var(--charcoal);
       list-style: none;
@@ -480,341 +653,158 @@
       align-items: center;
       gap: 12px;
     }
-    details.faq summary::after { content: "+"; font-size: 20px; color: var(--amber); font-weight: 700; }
-    details.faq[open] summary::after { content: "−"; }
-    details.faq p { margin-top: 12px; font-size: 15px; color: var(--muted); }
+    .faq summary::after { content: "+"; font-size: 24px; color: var(--amber); font-weight: 700; }
+    .faq[open] summary::after { content: "−"; }
+    .faq p { margin-top: 12px; font-size: 16.5px; color: var(--muted); }
 
     .disclaimer {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 18px 22px;
-      font-size: 13.5px;
+      max-width: 820px;
+      margin: 34px auto 0;
+      font-size: 14px;
       color: var(--muted);
-      margin-top: 28px;
+      text-align: center;
     }
 
-    footer.site-footer {
+    /* FOOTER */
+    .site-footer {
       background: var(--charcoal);
-      color: #D7DCE0;
-      padding: 36px 0;
-      font-size: 13.5px;
+      color: #E2D9CE;
+      padding: 28px 0 96px;
+      font-size: 14.5px;
     }
     .footer-inner {
       display: flex;
-      flex-wrap: wrap;
       justify-content: space-between;
-      gap: 16px;
       align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
     }
-    .footer-links { display: flex; gap: 18px; flex-wrap: wrap; }
+    .footer-links { display: flex; gap: 16px; flex-wrap: wrap; }
     .footer-links button {
       background: none;
       border: none;
-      color: #FAF6F0;
-      text-decoration: underline;
+      color: #F7C983;
+      font-size: 14.5px;
       cursor: pointer;
-      font-size: 13.5px;
+      text-decoration: underline;
     }
 
-    /* Modals */
+    /* MODALS */
     .modal-backdrop {
       position: fixed;
       inset: 0;
-      background: rgba(20, 24, 28, 0.62);
+      background: rgba(0,0,0,0.55);
       display: flex;
       align-items: center;
       justify-content: center;
       padding: 20px;
-      z-index: 50;
+      z-index: 100;
     }
     .modal-backdrop[hidden] { display: none; }
     .modal {
-      background: var(--surface);
-      border-radius: 18px;
-      max-width: 640px;
+      background: var(--white);
+      border-radius: 16px;
+      max-width: 620px;
       width: 100%;
-      max-height: 86vh;
+      max-height: 85vh;
       overflow-y: auto;
-      padding: 28px;
-      box-shadow: 0 24px 60px rgba(0,0,0,0.28);
+      padding: 26px;
+      font-size: 16px;
     }
-    .modal-head {
+    .modal-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+    .modal-close { background: none; border: none; font-size: 28px; cursor: pointer; color: var(--charcoal); }
+    .modal h3 { font-size: 19px; margin: 16px 0 8px; }
+    .modal ul { padding-left: 20px; display: grid; gap: 6px; }
+
+    /* STICKY MOBILE CTA */
+    .sticky-cta {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(255, 255, 255, 0.98);
+      border-top: 2px solid var(--border);
+      padding: 12px 16px;
       display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 16px;
-      padding-bottom: 12px;
-      border-bottom: 1px solid var(--border);
-    }
-    .modal-close {
-      background: var(--bg-alt);
-      border: none;
-      width: 34px;
-      height: 34px;
-      border-radius: 50%;
-      font-size: 20px;
-      cursor: pointer;
-      color: var(--charcoal);
-    }
-    .modal h3 { font-size: 17px; margin: 16px 0 6px; }
-    .modal p, .modal li { font-size: 14.5px; color: var(--muted); margin-bottom: 8px; }
-    .modal ul { margin-left: 20px; }
-
-    @media (max-width: 860px) {
-      .hero-grid, .split, .grid-3, .modules-grid, .guarantee-box { grid-template-columns: 1fr; }
-      .hero { padding: 30px 0 42px; }
-      .header-tag { display: none; }
-      .guarantee-box { text-align: center; justify-items: center; }
-    }
-
-    /* Price inline strip in Hero */
-    .hero-price-row {
-      display: flex;
-      align-items: baseline;
-      gap: 10px;
-      margin: 14px 0 14px;
-      flex-wrap: wrap;
-    }
-    .hero-price-val {
-      font-size: 28px;
-      font-weight: 800;
-      color: var(--charcoal);
-      letter-spacing: -0.02em;
-    }
-    .hero-price-note {
-      font-size: 13.5px;
-      color: var(--sage);
-      font-weight: 600;
-      background: var(--sage-soft);
-      padding: 4px 10px;
-      border-radius: 999px;
-    }
-
-    /* Veja por dentro do guia */
-
-    /* Veja por dentro do guia */
-    .preview-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 28px;
-      margin-top: 28px;
-    }
-    .preview-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      overflow: hidden;
-      box-shadow: var(--shadow);
-    }
-    .preview-card img {
-      width: 100%;
-      height: auto;
-      display: block;
-      border-bottom: 1px solid var(--border);
-    }
-    .preview-cap { padding: 16px 20px; }
-    .preview-cap strong { display: block; font-size: 15.5px; color: var(--charcoal); margin-bottom: 4px; }
-    .preview-cap span { font-size: 13.5px; color: var(--muted); }
-
-    /* Proof strip (sinais reais verificáveis) */
-    .proof-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
-    .proof-item { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 16px 18px; box-shadow: var(--shadow); }
-    .proof-item strong { display: block; color: var(--charcoal); font-size: 15.5px; margin-bottom: 4px; }
-    .proof-item span { color: var(--muted); font-size: 14px; }
-
-    /* Objeção: Porquê pagar 12,90 € vs grátis */
-    .vs-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 22px;
-      margin-top: 24px;
-    }
-    .vs-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 24px;
-      box-shadow: var(--shadow);
-    }
-    .vs-card.win {
-      border: 2px solid var(--sage);
-      background: linear-gradient(180deg, #FFFFFF 0%, #F7FBF7 100%);
-    }
-    .vs-card h3 { font-size: 20px; margin-bottom: 14px; }
-    .vs-list { list-style: none; display: grid; gap: 11px; }
-    .vs-list li { padding-left: 24px; position: relative; font-size: 14.5px; color: var(--ink); }
-    .vs-list.bad li::before { content: "✗"; position: absolute; left: 0; color: var(--danger); font-weight: 800; }
-    .vs-list.good li::before { content: "✓"; position: absolute; left: 0; color: var(--sage); font-weight: 800; }
-
-    /* Amostra real de 1 receita completa */
-    .sample-recipe {
-      max-width: 780px;
-      margin: 26px auto 0;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-top: 4px solid var(--amber);
-      border-radius: 18px;
-      padding: 28px;
-      box-shadow: var(--shadow);
-    }
-    .sample-head {
-      display: flex;
-      flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
       gap: 12px;
-      padding-bottom: 16px;
-      border-bottom: 1px solid var(--border);
-      margin-bottom: 18px;
+      z-index: 60;
+      box-shadow: 0 -6px 20px rgba(0,0,0,0.1);
+      transform: translateY(110%);
+      transition: transform 0.2s ease;
     }
-    .sample-head h3 { font-size: 23px; }
-    .sample-specs {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-    .spec-chip {
-      background: var(--amber-soft);
-      color: var(--amber-dark);
-      font-size: 12.5px;
-      font-weight: 700;
-      padding: 5px 11px;
-      border-radius: 999px;
-    }
-    .spec-chip.sage { background: var(--sage-soft); color: var(--sage); }
-    .sample-body {
-      display: grid;
-      grid-template-columns: 0.9fr 1.1fr;
-      gap: 24px;
-    }
-    .sample-body h4 {
-      font-family: 'Inter', sans-serif;
-      font-size: 12.5px;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--amber-dark);
-      margin-bottom: 10px;
-    }
-    .sample-ing { list-style: disc; padding-left: 18px; font-size: 14.5px; color: var(--ink); display: grid; gap: 6px; }
-    .sample-steps { padding-left: 18px; font-size: 14.5px; color: var(--ink); display: grid; gap: 8px; }
-    .sample-tip {
-      margin-top: 18px;
-      background: var(--sage-soft);
-      border-left: 4px solid var(--sage);
-      padding: 13px 16px;
-      border-radius: 10px;
-      font-size: 14px;
-      color: var(--charcoal);
+    .sticky-cta.is-visible { transform: translateY(0); }
+    .sticky-price { line-height: 1.15; }
+    .sticky-price small { display: block; font-size: 12.5px; color: var(--muted); }
+    .sticky-price strong { font-size: 21px; color: var(--charcoal); }
+    .sticky-cta .btn-cta {
+      width: auto;
+      flex: 1;
+      min-height: 50px;
+      padding: 12px 16px;
+      font-size: 16.5px;
     }
 
-    /* Sticky mobile CTA bar */
-    .sticky-cta { display: none; }
-
+    .mobile-hero-card { display: none; }
     @media (max-width: 860px) {
-      .container { padding: 0 14px; }
-      .topbar {
-        font-size: 11px;
-        padding: 5px 8px;
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
-      }
-      header.site-header {
-        padding: 7px 0;
-        position: static;
-      }
-      .brand { font-size: 12px; gap: 7px; }
-      .brand-dot { width: 9px; height: 9px; box-shadow: 0 0 0 3px var(--amber-soft); }
+      .topbar { font-size: 13px; padding: 7px 10px; }
+      .site-header { padding: 10px 0; }
       .header-tag { display: none; }
-
-      /* Dobra 1 compacta: garante CTA 100% inteiro em 360x740, 375x667 e 390x700 (Meta in-app) */
-      .hero { padding: 10px 0 22px; }
-      .hero-grid { grid-template-columns: 1fr; gap: 10px; }
-      .hero-media { order: -1; }
-      .compare-hero {
-        padding: 6px;
-        gap: 6px;
-        border-radius: 13px;
+      .hero { padding: 12px 0 24px; }
+      .hero-grid, .proof-strip, .grid-3, .vs-grid, .sample-body, .split, .preview-grid, .modules-grid {
+        grid-template-columns: 1fr;
       }
-      .compare-pane { border-radius: 9px; }
-      .compare-pane img {
-        aspect-ratio: auto;
-        height: 118px;
+      .hero-media { display: none; }
+      .mobile-hero-card {
+        display: block;
+        background: var(--white);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        overflow: hidden;
+        margin: 8px 0 10px;
+        box-shadow: var(--shadow);
       }
-      .compare-tag {
-        left: 5px;
-        right: 5px;
-        bottom: 5px;
-        padding: 4px 6px;
-        font-size: 10.5px;
-        border-radius: 6px;
-      }
-      .compare-tag span { font-size: 9.5px; }
-
-      .pill { display: none; }
-      .hero h1 {
-        font-size: 25px !important;
-        line-height: 1.12 !important;
-        margin-bottom: 6px !important;
-      }
-      .hero-sub {
-        font-size: 14px !important;
-        line-height: 1.4 !important;
-        margin-bottom: 10px !important;
-      }
-      .hero-price-row {
-        margin: 0 0 10px;
-        gap: 8px;
-      }
-      .hero-price-val { font-size: 25px; }
-      .hero-price-note { font-size: 12px; }
-      .hero-bullets { display: none; }
-      .btn-cta {
+      .mobile-hero-card img {
         width: 100%;
-        text-align: center;
-        justify-content: center;
-        padding: 14px 16px !important;
-        font-size: 15.5px !important;
+        height: 148px;
+        object-fit: cover;
+        object-position: center 45%;
       }
-      .cta-micro {
-        gap: 8px !important;
-        font-size: 11.5px !important;
-        margin-top: 8px !important;
-        justify-content: center;
+      .mobile-quick-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 5px;
+        padding: 8px;
+        background: var(--white);
       }
-
-      .preview-grid, .proof-strip, .vs-grid, .sample-body { grid-template-columns: 1fr; gap: 16px; }
-      .sample-recipe { padding: 18px; }
-      body { padding-bottom: 76px; }
-      .sticky-cta {
-        display: flex;
-        transform: translateY(110%);
-        transition: transform 0.2s ease;
-        align-items: center;
-        justify-content: space-between;
-        gap: 12px;
-        position: fixed;
-        left: 0;
-        right: 0;
-        bottom: 0;
-        z-index: 40;
-        background: rgba(255,255,255,0.97);
-        border-top: 1px solid var(--border);
-        padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
-        box-shadow: 0 -8px 24px rgba(31,36,40,0.12);
+      .mobile-quick-item {
+        background: var(--cream);
+        border-radius: 8px;
+        padding: 6px 8px;
+        font-size: 13px;
+        line-height: 1.25;
       }
-      .sticky-cta.is-visible { transform: translateY(0); }
-      .sticky-cta .sticky-price { line-height: 1.15; white-space: nowrap; }
-      .sticky-cta .sticky-price small { display: block; color: var(--muted); font-size: 11px; font-weight: 500; }
-      .sticky-cta .sticky-price strong { font-size: 20px; color: var(--charcoal); font-weight: 800; }
-      .sticky-cta .btn-cta { padding: 12px 14px !important; font-size: 14.5px !important; flex: 1; }
+      .mobile-quick-item strong { display: block; color: var(--charcoal); font-size: 13px; }
+      .mobile-quick-item span { display: inline-block; margin-top: 2px; background: #FFEC78; color: #111; font-weight: 800; font-size: 12.5px; padding: 2px 6px; border-radius: 5px; }
+      .pill { font-size: 12px; padding: 4px 10px; margin-bottom: 6px; }
+      .hero h1 { font-size: 25.5px; margin-bottom: 6px; line-height: 1.14; }
+      .hero-sub { font-size: 15px; margin-bottom: 8px; line-height: 1.38; }
+      .hero-price-box { padding: 8px 12px; margin-bottom: 10px; gap: 4px 10px; }
+      .hero-price-val { font-size: 28px; }
+      .hero-price-note { font-size: 13.5px; }
+      .hero-price-basis { font-size: 12px; line-height: 1.3; }
+      .btn-cta { min-height: 54px; font-size: 17.5px; padding: 12px 16px; }
+      .pay-badges { margin-top: 10px; margin-bottom: 14px; gap: 6px; }
+      .pay-pill { font-size: 12.5px; padding: 5px 9px; }
+      .guarantee-box { flex-direction: column; text-align: center; }
+      .offer-box { padding: 28px 18px; }
     }
   </style>
 </head>
 <body>
   <div class="topbar">
-    Guia Digital <strong>PT-PT</strong> · PDF Imediato · <strong>12,90 € (IVA incl.)</strong>
+    Guia Digital <strong>PT-PT</strong> · PDF Imediato · <strong>12,90 € (IVA incluído)</strong>
   </div>
 
   <header class="site-header">
@@ -825,45 +815,77 @@
   </header>
 
   <main id="topo">
-    <!-- HERO -->
+    <!-- HERO ALINHADO AO CR07 (CLÁSSICOS PORTUGUESES) -->
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <div class="pill">Método Graus &amp; Minutos · Air Fryer PT-PT</div>
-          <h1>Não é o frango — são os <em>graus</em> e os <em>minutos</em>.</h1>
+          <div class="pill">Cozinha Portuguesa na Air Fryer · Graus &amp; Minutos</div>
+          <h1>Clássicos portugueses <em>estaladiços</em> na air fryer — sem fritar em óleo.</h1>
           <p class="hero-sub">
-            <strong>150 receitas de air fryer em PT-PT</strong> com °C e minutos exatos para carnes suculentas, batatas estaladiças e jantares em 15 minutos com ingredientes do supermercado.
+            Pastéis de bacalhau, bacalhau com broa, fêveras à portuguesa e batatas douradas: <strong>150 receitas em Português de Portugal</strong> com °C e minutos exatos para acertar à primeira.
           </p>
 
-          <div class="hero-price-row">
+          <div class="mobile-hero-card">
+            <img src="./assets/hero-classicos.webp" width="960" height="720" alt="Pastéis de bacalhau dourados e bacalhau com broa na air fryer" fetchpriority="high" />
+            <div class="mobile-quick-grid">
+              <div class="mobile-quick-item"><strong>Pastéis de bacalhau</strong><span>195 °C · 11 min</span></div>
+              <div class="mobile-quick-item"><strong>Bacalhau com broa</strong><span>185 °C · 12 min</span></div>
+              <div class="mobile-quick-item"><strong>Fêveras à portuguesa</strong><span>190 °C · 10 min</span></div>
+              <div class="mobile-quick-item"><strong>Batatas caseiras</strong><span>195 °C · 16 min</span></div>
+            </div>
+          </div>
+
+          <div class="hero-price-box">
             <span class="hero-price-val">12,90 €</span>
             <span class="hero-price-note">IVA incluído · Acesso imediato em PDF</span>
+            <div class="hero-price-basis">Valor dos 3 conteúdos em separado: 26,70 €. Aqui juntos por 12,90 €.</div>
           </div>
+
           <a class="btn-cta" data-checkout-cta href="https://pay.hotmart.com/Q109175518Y?checkoutMode=10" onclick="trackCheckoutClick()">
             Quero as 150 Receitas — 12,90 € →
           </a>
+
           <div class="cta-micro">
-            <span>✓ Acesso imediato em PDF</span>
+            <span>✓ PDF imediato por e-mail</span>
             <span>✓ 15 dias garantia Hotmart</span>
-            <span>✓ Tabela de graus incluída</span>
+            <span>✓ Sem subscrições</span>
           </div>
+
+          <div class="pay-badges" aria-label="Métodos de pagamento disponíveis em Portugal">
+            <span class="pay-pill"><span class="dot-mb"></span>Multibanco</span>
+            <span class="pay-pill"><span class="dot-mbway"></span>MB WAY</span>
+            <span class="pay-pill"><span class="dot-card"></span>Cartão Visa / Mastercard</span>
+          </div>
+
           <ul class="hero-bullets">
-            <li><strong>150 receitas completas</strong>: carnes, aves, peixes, batatas estaladiças, legumes e entradas</li>
-            <li><strong>Jantares em 10 a 15 minutos</strong> sem sujar tachos nem frigideiras</li>
-            <li><strong>Tabela imprimível de graus e minutos</strong> + Bónus de 4 semanas de menus e limpeza</li>
-            <li>Funciona em <strong>qualquer marca ou capacidade</strong> (3,5 L a 9 L)</li>
+            <li><strong>150 receitas completas em PT-PT</strong>: bacalhau, peixes, carnes portuguesas, batatas estaladiças, legumes e entradas</li>
+            <li><strong>Sem cheiro a fritos nem ligar o forno grande</strong> — refeições prontas em 10 a 15 minutos</li>
+            <li><strong>Tabela imprimível de graus e minutos incluída</strong> para consultar na cozinha num relance</li>
+            <li>Funciona em <strong>qualquer marca ou capacidade</strong> de air fryer (3,5 L a 9 L)</li>
           </ul>
         </div>
 
         <div class="hero-media">
-          <div class="compare-hero">
-            <div class="compare-pane">
-              <img src="./assets/compare-dry.webp" width="420" height="420" alt="Peito de frango seco feito a 200 graus no olhómetro" fetchpriority="high" />
-              <div class="compare-tag bad">✗ 200 °C no olhómetro<span>Queima fora, seca dentro</span></div>
-            </div>
-            <div class="compare-pane">
-              <img src="./assets/compare-juicy.webp" width="420" height="420" alt="Peito de frango dourado e suculento feito a 180 graus em 15 minutos" fetchpriority="high" />
-              <div class="compare-tag good">✓ 180 °C · 15 min<span>Dourado fora, suculento dentro</span></div>
+          <img src="./assets/hero-classicos.webp" width="960" height="720" alt="Pastéis de bacalhau dourados e bacalhau com broa com batatinhas assadas preparados na air fryer" fetchpriority="high" />
+          <div class="quick-table">
+            <div class="quick-table-title">Exemplos reais do guia (graus &amp; minutos exatos)</div>
+            <div class="quick-rows">
+              <div class="quick-row">
+                <strong>Pastéis de bacalhau</strong>
+                <span class="quick-badge">195 °C · 11 min</span>
+              </div>
+              <div class="quick-row">
+                <strong>Bacalhau com broa</strong>
+                <span class="quick-badge">185 °C · 12 min</span>
+              </div>
+              <div class="quick-row">
+                <strong>Fêveras à portuguesa</strong>
+                <span class="quick-badge">190 °C · 10 min</span>
+              </div>
+              <div class="quick-row">
+                <strong>Batatas caseiras em palitos</strong>
+                <span class="quick-badge">195 °C · 16 min</span>
+              </div>
             </div>
           </div>
         </div>
@@ -874,67 +896,76 @@
     <section class="sec" style="padding-top:24px; padding-bottom:24px;">
       <div class="container">
         <div class="proof-strip">
-          <div class="proof-item"><strong>Acesso imediato em PDF</strong><span>4 módulos completos (150 receitas) + Tabela Imprimível de Graus &amp; Minutos no seu e-mail em segundos.</span></div>
-          <div class="proof-item"><strong>Garantia de 15 dias pela Hotmart</strong><span>Pagamento seguro (MB WAY, Multibanco, Cartão ou PayPal) com reembolso de 100% sem perguntas.</span></div>
-          <div class="proof-item"><strong>100% Português de Portugal</strong><span>Gramas, °C e ingredientes reais do Continente, Pingo Doce, Lidl e Mercadona — sem traduções estranhas.</span></div>
+          <div class="proof-item">
+            <strong>Acesso imediato em PDF</strong>
+            <span>Recebe os 4 módulos completos (150 receitas) + Tabela Imprimível de Graus &amp; Minutos no seu e-mail logo após a confirmação do pagamento.</span>
+          </div>
+          <div class="proof-item">
+            <strong>Garantia de 15 dias pela Hotmart</strong>
+            <span>Pagamento seguro por Multibanco, MB WAY, Cartão ou PayPal, com reembolso integral de 12,90 € sem perguntas.</span>
+          </div>
+          <div class="proof-item">
+            <strong>100% Português de Portugal</strong>
+            <span>Gramas, °C e ingredientes reais do Continente, Pingo Doce, Lidl e Mercadona — sem traduções estranhas.</span>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- WHY IT FAILS -->
+    <!-- PORQUE FALHA NO OLHÓMETRO -->
     <section class="sec alt">
       <div class="container">
         <div class="sec-head center">
           <div class="sec-kicker">Porque é que a air fryer acaba parada na bancada</div>
-          <h2>Os 3 ajustes que resolvem o ponto estaladiço à primeira</h2>
-          <p>A maioria das pessoas usa a air fryer só para aquecer batatas congeladas porque ninguém lhes deu as temperaturas exatas nem a regra da circulação de ar.</p>
+          <h2>Os 3 ajustes que mudam tudo nos clássicos de casa</h2>
+          <p>A maioria das pessoas usa a air fryer só para aquecer batatas congeladas porque ninguém lhes deu as temperaturas certas para a nossa cozinha portuguesa.</p>
         </div>
 
         <div class="grid-3">
           <div class="card">
             <div class="card-icon">1</div>
-            <h3>Peito de frango e salmão secos</h3>
-            <p>Usar 200 °C para tudo queima o exterior antes de cozinhar o centro. Com 180 °C exatos e 3 minutos de descanso, o interior fica sempre suculento.</p>
+            <h3>Pastéis e pataniscas pálidos ou secos</h3>
+            <p>Sem uma película fina de azeite e os 190–195 °C certos, os salgadinhos ficam secos em vez de dourados. O ajuste de 1 minuto muda a crosta por completo.</p>
           </div>
           <div class="card">
             <div class="card-icon">2</div>
-            <h3>Batatas e legumes moles</h3>
-            <p>Humidade superficial + cesto cheio cria vapor em vez de crocância. Secar com papel e dar espaço no cesto muda o resultado na hora.</p>
+            <h3>Bacalhau e carnes ressequidos</h3>
+            <p>Usar 200 °C para tudo seca o peixe e as fêveras por dentro. Com 180–185 °C exatos e o tempo certo de repouso, o bacalhau solta em lascas suculentas.</p>
           </div>
           <div class="card">
             <div class="card-icon">3</div>
-            <h3>Falta de ideias às 20h</h3>
-            <p>Ao chegar a casa depois do trabalho, basta abrir o PDF no telemóvel, seguir °C e minutos exatos e pôr o jantar na mesa em 15 minutos.</p>
+            <h3>Ligar o forno grande para duas doses</h3>
+            <p>Na air fryer poupa tempo e eletricidade: bacalhau com broa, fêveras ou batatas a murro ficam prontos em 10 a 15 minutos, sem sujar tachos nem frigideiras.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- OBJEÇÃO: PORQUE PAGAR 12,90 € SE HÁ RECEITAS GRÁTIS -->
+    <!-- OBJEÇÃO: PORQUE PAGAR 12,90 € -->
     <section class="sec">
       <div class="container">
         <div class="sec-head center">
           <div class="sec-kicker">Pergunta Honesta</div>
-          <h2>Porque pagar 12,90 € se há receitas grátis no Google e no YouTube?</h2>
-          <p>Pode encontrar receitas soltas na internet — mas quase sempre paga com tempo perdido, comida seca e ingredientes que não existem no supermercado em Portugal.</p>
+          <h2>Porque pagar 12,90 € se há receitas grátis na internet?</h2>
+          <p>Há receitas soltas online — mas quase sempre paga com tempo perdido, comida seca e medidas que não funcionam na sua cozinha.</p>
         </div>
 
         <div class="vs-grid">
           <div class="vs-card">
-            <h3>Pesquisar grátis às 20h</h3>
+            <h3>Pesquisar grátis à hora do jantar</h3>
             <ul class="vs-list bad">
-              <li>Ver vídeos de 8 minutos com anúncios só para descobrir 1 temperatura.</li>
-              <li>Receitas em inglês (°F, <em>cups</em>) ou PT-BR com ingredientes difíceis de achar em Portugal.</li>
-              <li>Cada blogue diz um tempo diferente — e o peito de frango volta a sair seco.</li>
-              <li>Sem tabela de referência rápida para o frigorífico nem organização por proteína.</li>
+              <li>Ver vídeos longos cheios de anúncios só para descobrir uma temperatura.</li>
+              <li>Receitas em inglês (°F, <em>cups</em>) ou noutros sotaques com ingredientes difíceis de encontrar em Portugal.</li>
+              <li>Cada site diz um tempo diferente — e o peixe ou a carne voltam a sair secos.</li>
+              <li>Sem tabela de referência rápida para colar no frigorífico.</li>
             </ul>
           </div>
           <div class="vs-card win">
             <h3>Guia Cozinha Estaladiça · 12,90 €</h3>
             <ul class="vs-list good">
-              <li><strong>Consulta em 5 segundos</strong> no telemóvel ou na tabela imprimível do frigorífico.</li>
-              <li><strong>100% em PT-PT</strong> com gramas, °C e ingredientes de Continente, Pingo Doce, Lidl e Mercadona.</li>
-              <li><strong>Graus, minutos e momento de virar testados</strong> para modelos de 3,5 L a 9 L vendidos em Portugal.</li>
+              <li><strong>Consulta em 5 segundos</strong> no telemóvel, no tablet ou na tabela imprimível do frigorífico.</li>
+              <li><strong>100% em Português de Portugal</strong> com gramas, °C e ingredientes de Continente, Pingo Doce, Lidl e Mercadona.</li>
+              <li><strong>Graus, minutos e momento de virar testados</strong> para air fryers de 3,5 L a 9 L vendidas em Portugal.</li>
               <li><strong>150 receitas organizadas por família</strong> — menos de 0,09 € por receita, para usar todos os dias.</li>
             </ul>
           </div>
@@ -942,22 +973,22 @@
       </div>
     </section>
 
-    <!-- AMOSTRA REAL DE 1 RECEITA COMPLETA -->
+    <!-- AMOSTRA REAL DO GUIA (CLÁSSICO PORTUGUÊS) -->
     <section class="sec alt">
       <div class="container">
         <div class="sec-head center">
-          <div class="sec-kicker">Amostra Real do Módulo 2 · Receita #01</div>
+          <div class="sec-kicker">Amostra Real do Módulo 3 · Receita #059</div>
           <h2>Veja exatamente como vem cada receita antes de comprar</h2>
-          <p>Experimente esta receita hoje mesmo na sua air fryer. Todas as 150 receitas do guia seguem esta estrutura direta, sem enrolação.</p>
+          <p>Experimente esta receita esta semana na sua air fryer. Todas as 150 receitas do guia seguem esta estrutura clara, direta e sem rodeios.</p>
         </div>
 
         <article class="sample-recipe">
           <div class="sample-head">
-            <h3>Peito de Frango Suculento ao Alho e Limão</h3>
+            <h3>Bacalhau com Broa Estaladiça em 12 Minutos</h3>
             <div class="sample-specs">
-              <span class="spec-chip">180 °C</span>
-              <span class="spec-chip">15 min</span>
-              <span class="spec-chip sage">Virar aos 8 min</span>
+              <span class="spec-chip">185 °C</span>
+              <span class="spec-chip">12 min</span>
+              <span class="spec-chip sage">Não virar</span>
               <span class="spec-chip sage">2 porções</span>
             </div>
           </div>
@@ -965,30 +996,30 @@
             <div>
               <h4>Ingredientes</h4>
               <ul class="sample-ing">
-                <li>2 peitos de frango (aprox. 180 g cada)</li>
-                <li>1 c. sopa de azeite virgem extra</li>
-                <li>Raspa e sumo de ½ limão</li>
-                <li>1 dente de alho bem picado (ou ½ c. chá alho em pó)</li>
-                <li>½ c. chá de pimentão-doce e orégãos</li>
-                <li>Sal fino e pimenta preta q.b.</li>
+                <li>2 postas altas de bacalhau demolhado (aprox. 200 g cada)</li>
+                <li>80 g de broa de milho esfarelada grosseiramente</li>
+                <li>2 dentes de alho bem picados</li>
+                <li>2 colheres de sopa de azeite virgem extra</li>
+                <li>Coentros ou salsa fresca picada q.b.</li>
+                <li>Pimenta preta moída na hora</li>
               </ul>
             </div>
             <div>
               <h4>Preparação Passo a Passo</h4>
               <ol class="sample-steps">
-                <li><strong>Seque bem o frango</strong> com papel de cozinha (este passo evita que coza a vapor).</li>
-                <li>Misture o azeite, o limão, o alho, o pimentão-doce, o sal e a pimenta e barre os dois lados.</li>
-                <li>Pré-aqueça a air fryer 3 min a 180 °C. Coloque os peitos sem sobrepor e asse <strong>8 minutos</strong>.</li>
-                <li><strong>Vire aos 8 minutos</strong> e asse mais <strong>7 minutos</strong> (cestos de 3,5 L–4 L: retire 1 min).</li>
+                <li><strong>Seque bem o bacalhau</strong> com papel de cozinha para evitar excesso de água no cesto.</li>
+                <li>Misture a broa esfarelada com o alho, os coentros e 1 colher de sopa de azeite.</li>
+                <li>Pré-aqueça a air fryer 3 min a 185 °C. Regue o bacalhau com o restante azeite e asse <strong>6 minutos</strong> (pele para baixo).</li>
+                <li>Cubra o topo das postas com a broa temperada, pressione ligeiramente e gratine mais <strong>6 minutos</strong> a 185 °C sem virar.</li>
               </ol>
             </div>
           </div>
           <div class="sample-tip">
-            <strong>Dica de Crocância &amp; Suculência:</strong> Retire do cesto e deixe <strong>repousar 3 minutos inteiros</strong> antes de fatiar. O calor residual fecha o ponto (74 °C no centro) e mantém todos os sucos dentro da carne em vez de escorrerem para a tábua.
+            <strong>Segredo de Crocância &amp; Ponto:</strong> Assar os primeiros 6 minutos sem a broa garante que o centro do bacalhau lasca facilmente sem queimar a crosta. Se a sua air fryer for compacta (3,5 L–4 L), verifique a crosta aos 10 minutos.
           </div>
         </article>
 
-        <div style="text-align:center; margin-top:26px;">
+        <div style="text-align:center; margin-top:28px;">
           <a class="btn-cta" data-checkout-cta href="https://pay.hotmart.com/Q109175518Y?checkoutMode=10" onclick="trackCheckoutClick()">
             Quero as 150 Receitas — 12,90 € →
           </a>
@@ -999,15 +1030,15 @@
     <!-- SHOWCASE -->
     <section class="sec">
       <div class="container split">
-        <img src="./assets/pratos.webp" width="720" height="540" loading="lazy" alt="Mesa com pratos estaladiços preparados na air fryer: salmão, frango, legumes e folhados" />
+        <img src="./assets/pratos.webp" width="720" height="540" loading="lazy" alt="Mesa com pratos estaladiços preparados na air fryer: salmão, frango, legumes e entradas" />
         <div>
           <div class="sec-kicker">Cozinha do Dia a Dia em Portugal</div>
-          <h2 style="font-size:clamp(25px,3vw,34px); margin-bottom:14px;">Da entrada ao jantar completo num só cesto</h2>
+          <h2 style="font-size:clamp(26px,3vw,34px); margin-bottom:14px;">Da entrada ao jantar completo num só cesto</h2>
           <p style="color:var(--muted); margin-bottom:16px;">
             Todas as 150 receitas da <strong>Cozinha Estaladiça</strong> foram escritas em Português de Portugal para a despensa real de quem faz compras no Continente, Pingo Doce, Lidl ou Mercadona.
           </p>
           <p style="color:var(--muted); margin-bottom:24px;">
-            Cada cartão de receita traz em destaque a <strong>temperatura (°C)</strong>, os <strong>minutos exatos</strong> e o <strong>momento de virar ou agitar</strong> — para consultar num relance no telemóvel ou tablet.
+            Cada cartão de receita traz em letra grande e legível a <strong>temperatura (°C)</strong>, os <strong>minutos exatos</strong> e o <strong>momento de virar ou agitar</strong> — para consultar sem esforço no telemóvel ou impresso na bancada.
           </p>
           <a class="btn-cta" data-checkout-cta href="https://pay.hotmart.com/Q109175518Y?checkoutMode=10" onclick="trackCheckoutClick()">
             Quero as 150 Receitas — 12,90 € →
@@ -1021,22 +1052,22 @@
       <div class="container">
         <div class="sec-head center">
           <div class="sec-kicker">Veja por dentro do guia</div>
-          <h2>Páginas reais do PDF — claras, visuais e prontas para a cozinha</h2>
-          <p>Nada de blocos de texto confusos. Recebe o método ilustrado e a <strong>Tabela Imprimível de Graus &amp; Minutos</strong> pronta para colar no frigorífico ou consultar no telemóvel.</p>
+          <h2>Páginas reais do PDF — claras, visuais e fáceis de ler</h2>
+          <p>Nada de blocos de texto confusos. Recebe o método ilustrado e a <strong>Tabela Imprimível de Graus &amp; Minutos</strong> pronta para colar no frigorífico ou abrir no telemóvel.</p>
         </div>
         <div class="preview-grid">
           <div class="preview-card">
             <img src="./assets/preview-m1.webp" width="720" height="1018" alt="Pré-visualização do Módulo 1: comparativo visual e os 5 erros clássicos na air fryer" loading="lazy" />
             <div class="preview-cap">
               <strong>Módulo 1 · Comparativo visual e os 5 erros clássicos</strong>
-              <span>Porque o frango seca a 200 °C e como acertar crosta dourada e interior suculento à primeira.</span>
+              <span>Porque é que os alimentos secam a 200 °C e como acertar crosta dourada e interior suculento à primeira.</span>
             </div>
           </div>
           <div class="preview-card">
             <img src="./assets/preview-tabela.webp" width="720" height="1018" alt="Pré-visualização da Tabela Rápida de Graus e Minutos imprimível" loading="lazy" />
             <div class="preview-cap">
               <strong>Página 3 · Tabela Rápida de Graus &amp; Minutos (imprimível)</strong>
-              <span>Organizada por cores — carnes, peixes, batatas, legumes e ovos com °C, minutos e tempo de virar.</span>
+              <span>Organizada por cores — carnes, peixes, bacalhau, batatas, legumes e ovos com °C, minutos e tempo de virar.</span>
             </div>
           </div>
         </div>
@@ -1047,9 +1078,9 @@
     <section class="sec">
       <div class="container">
         <div class="sec-head center">
-          <div class="sec-kicker">O que recebe na área de acesso</div>
-          <h2>4 Módulos Principais + Bónus de Organização &amp; Domínio</h2>
-          <p>Ficheiros PDF limpos, bem diagramados e fáceis de ler no telemóvel, tablet, computador ou impressos na cozinha.</p>
+          <div class="sec-kicker">O que recebe na sua área de acesso</div>
+          <h2>4 Módulos Principais + Bónus de Organização &amp; Limpeza</h2>
+          <p>Ficheiros PDF limpos, bem diagramados e pensados para ler facilmente no telemóvel, no tablet ou impressos na cozinha.</p>
         </div>
 
         <div class="modules-grid">
@@ -1061,39 +1092,39 @@
           <div class="mod-card">
             <div class="mod-tag">Módulo 2 · 55 Receitas</div>
             <h3>Carnes e Aves Estaladiças</h3>
-            <p>55 receitas de frango, peru, porco e vaca: peito suculento, coxas estaladiças, fêveras à portuguesa, lombinho, bifes no ponto e almôndegas.</p>
+            <p>55 receitas de frango, peru, porco e vaca: fêveras à portuguesa, bifanas no cesto, lombinho, peito suculento, coxas estaladiças e almôndegas.</p>
           </div>
           <div class="mod-card">
             <div class="mod-tag">Módulo 3 · 55 Receitas</div>
-            <h3>Peixes, Legumes e Acompanhamentos</h3>
-            <p>55 receitas de bacalhau, salmão, dourada, camarão, batatas verdadeiramente estaladiças, brócolos, courgette e acompanhamentos de 10 minutos.</p>
+            <h3>Peixes, Bacalhau, Batatas e Legumes</h3>
+            <p>55 receitas de pastéis de bacalhau sem óleo, bacalhau com broa, pataniscas, bacalhau à Lagareiro, sardinhas sem cheiro, salmão, batatas estaladiças e legumes dourados.</p>
           </div>
           <div class="mod-card">
             <div class="mod-tag">Módulo 4 · 40 Receitas</div>
             <h3>Pequenos-Almoços, Tostas e Entradas</h3>
-            <p>40 receitas de ovos sem tacho, tostas douradas, scones, folhados, camembert assado, pimentos Padrón e petiscos rápidos.</p>
+            <p>40 receitas de ovos sem tacho, tostas douradas, scones, rabanadas sem fritura, folhados, camembert assado, pimentos Padrón e entradas rápidas.</p>
           </div>
-          <div class="mod-card bonus" style="grid-column: 1 / -1;">
+          <div class="mod-card bonus">
             <div class="mod-tag">Bónus Exclusivo Incluído</div>
             <h3>Manual de Rotina, Conversor de Forno, 15 Erros Fatais &amp; Limpeza</h3>
-            <p>4 semanas completas de menus rápidos (segunda a sexta), lista de compras económica + batch prep de 30 min, conversor Forno Tradicional → Air Fryer (20 pratos), diagnóstico dos 15 erros de crocância e guia completo de limpeza em 3 minutos.</p>
+            <p>4 semanas completas de ementas rápidas (segunda a sexta), lista de compras económica, conversor Forno Tradicional → Air Fryer (20 pratos), diagnóstico dos 15 erros de crocância e guia completo de limpeza em 3 minutos.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- OFFER BOX -->
+    <!-- OFFER BOX WITH HONEST VALUE ANCHOR -->
     <section class="sec alt">
       <div class="container">
         <div class="split" style="margin-bottom:44px;">
           <div>
             <div class="sec-kicker">Formato Digital Prático</div>
-            <h2 style="font-size:clamp(25px,3vw,34px); margin-bottom:14px;">Sempre à mão na bancada da cozinha</h2>
+            <h2 style="font-size:clamp(26px,3vw,34px); margin-bottom:14px;">Sempre à mão na bancada da cozinha</h2>
             <p style="color:var(--muted); margin-bottom:14px;">
-              Recebe o acesso por e-mail segundos após a confirmação do pagamento. Pode abrir os PDFs no telemóvel, no tablet ou imprimir as suas páginas favoritas.
+              Recebe o acesso por e-mail logo após a confirmação do pagamento. Pode abrir os PDFs no telemóvel, no tablet ou imprimir as suas páginas favoritas.
             </p>
             <p style="color:var(--muted);">
-              Pagamento único sem mensalidades, processado em ambiente seguro pela Hotmart (Multibanco, MB WAY, Cartão ou PayPal).
+              Pagamento único sem mensalidades, processado em ambiente seguro pela Hotmart — pode pagar por <strong>Multibanco</strong>, <strong>MB WAY</strong>, <strong>Cartão</strong> ou <strong>PayPal</strong>.
             </p>
           </div>
           <img src="./assets/mockup.webp" width="720" height="540" loading="lazy" alt="Guia digital Cozinha Estaladiça aberto num tablet e páginas impressas na bancada da cozinha" />
@@ -1101,24 +1132,42 @@
 
         <div class="offer-box">
           <div class="sec-kicker">Coleção Digital Completa · Portugal</div>
-          <h2 style="font-size:clamp(26px,3.2vw,36px);">Cozinha Estaladiça — 150 Receitas</h2>
+          <h2 style="font-size:clamp(27px,3.2vw,36px);">Cozinha Estaladiça — 150 Receitas</h2>
+
+          <div class="value-stack">
+            <div class="value-row">
+              <span>✓ 4 Módulos Principais (150 Receitas PT-PT em PDF)</span>
+              <span class="v-price">14,90 €</span>
+            </div>
+            <div class="value-row">
+              <span>✓ Tabela Imprimível de Graus &amp; Minutos para o Frigorífico</span>
+              <span class="v-price">4,90 €</span>
+            </div>
+            <div class="value-row">
+              <span>✓ Bónus: 4 Semanas de Ementas, Conversor de Forno &amp; Limpeza</span>
+              <span class="v-price">6,90 €</span>
+            </div>
+            <div class="value-row">
+              <span>Soma dos conteúdos em separado</span>
+              <span class="v-price">26,70 €</span>
+            </div>
+          </div>
+
           <div class="price-row">
             <span class="price-now">12,90 €</span>
           </div>
-          <div class="price-note">Pagamento único · Menos de 0,09 € por receita · IVA incluído · Acesso imediato em PDF</div>
-
-          <ul class="offer-list">
-            <li>Módulo 1 — O Método Graus &amp; Minutos + Tabela Imprimível</li>
-            <li>Módulo 2 — 55 Receitas de Carnes e Aves Estaladiças</li>
-            <li>Módulo 3 — 55 Receitas de Peixes, Legumes e Acompanhamentos</li>
-            <li>Módulo 4 — 40 Receitas de Pequenos-Almoços, Tostas e Entradas</li>
-            <li>Bónus — 4 Semanas de Menus, Conversor de Forno, 15 Erros e Limpeza</li>
-            <li>15 dias de garantia incondicional de satisfação pela Hotmart</li>
-          </ul>
+          <div class="price-note">Pagamento único · Menos de 0,09 € por receita · IVA incluído</div>
 
           <a class="btn-cta" data-checkout-cta href="https://pay.hotmart.com/Q109175518Y?checkoutMode=10" onclick="trackCheckoutClick()">
             Garantir Acesso Imediato — 12,90 € →
           </a>
+
+          <div class="pay-badges center">
+            <span class="pay-pill"><span class="dot-mb"></span>Multibanco</span>
+            <span class="pay-pill"><span class="dot-mbway"></span>MB WAY</span>
+            <span class="pay-pill"><span class="dot-card"></span>Visa / Mastercard</span>
+          </div>
+
           <div class="cta-micro center">
             <span>✓ Pagamento seguro Hotmart</span>
             <span>✓ Sem subscrições</span>
@@ -1137,9 +1186,9 @@
             <span>Dias</span>
           </div>
           <div>
-            <h2 style="font-size:26px; margin-bottom:8px;">Garantia Incondicional de 15 Dias</h2>
-            <p style="color:var(--muted); font-size:15.5px;">
-              Experimente as receitas na sua própria air fryer durante duas semanas inteiras. Se achar que o guia não facilitou os seus jantares nem melhorou o ponto estaladiço das suas refeições, basta pedir o reembolso diretamente na Hotmart ou escrever para <strong>contacto@claroeditorial.com</strong> e devolvemos 100% do valor pago (12,90 €), sem perguntas.
+            <h2 style="font-size:27px; margin-bottom:8px;">Garantia Incondicional de 15 Dias</h2>
+            <p style="color:var(--muted); font-size:17px;">
+              Experimente as receitas na sua própria air fryer durante duas semanas inteiras. Se achar que o guia não facilitou as suas refeições nem melhorou o ponto estaladiço dos seus pratos, basta pedir o reembolso diretamente na Hotmart ou escrever para <strong>contacto@claroeditorial.com</strong> e devolvemos 100% do valor pago (12,90 €), sem perguntas.
             </p>
           </div>
         </div>
@@ -1155,8 +1204,8 @@
         </div>
         <div class="faq-list">
           <details class="faq">
-            <summary>Como recebo o guia após a compra?</summary>
-            <p>O produto é 100% digital em formato PDF. Assim que o pagamento é confirmado pela Hotmart, recebe automaticamente um e-mail com acesso imediato aos 4 módulos principais (150 receitas + Tabela Imprimível). Como oferta extra incluída, o Bónus exclusivo de 4 semanas de menus, conversor de forno e limpeza é libertado automaticamente ao 7.º dia na sua área de acesso.</p>
+            <summary>Como recebo o guia após o pagamento (incluindo por Multibanco)?</summary>
+            <p>O produto é 100% digital em formato PDF. Assim que o pagamento é confirmado pela Hotmart (no momento em MB WAY ou Cartão, ou assim que liquida a referência Multibanco), recebe automaticamente um e-mail com acesso imediato aos 4 módulos principais (150 receitas + Tabela Imprimível). O Bónus de 4 semanas de ementas, conversor de forno e limpeza é libertado automaticamente ao 7.º dia na mesma área de acesso.</p>
           </details>
           <details class="faq">
             <summary>Funciona com qualquer marca ou tamanho de air fryer?</summary>
@@ -1164,15 +1213,15 @@
           </details>
           <details class="faq">
             <summary>Os ingredientes encontram-se facilmente nos supermercados em Portugal?</summary>
-            <p>Sim. Todas as 150 receitas foram escritas em Português de Portugal para ingredientes comuns do dia a dia (frango, peru, fêveras, bacalhau, salmão, dourada, batata, brócolos, courgette, feijão-verde, ovos, pão e especiarias simples).</p>
+            <p>Sim. Todas as 150 receitas foram escritas em Português de Portugal para ingredientes comuns do dia a dia (bacalhau, fêveras, frango, peru, salmão, dourada, sardinhas, batata, brócolos, courgette, feijão-verde, ovos, broa e especiarias simples).</p>
           </details>
           <details class="faq">
             <summary>O preço de 12,90 € já inclui IVA?</summary>
             <p>Sim. O valor final em Portugal é exatamente 12,90 € com IVA incluído, sem custos adicionais nem mensalidades.</p>
           </details>
           <details class="faq">
-            <summary>Preciso de comprar muitos acessórios para fazer as receitas?</summary>
-            <p>Não. A grande maioria das receitas faz-se diretamente no cesto da sua air fryer. No Bónus incluído encontra também um guia honesto apenas com 2 ou 3 acessórios económicos opcionais que realmente facilitam a rotina.</p>
+            <summary>Preciso de comprar acessórios especiais para fazer as receitas?</summary>
+            <p>Não. A grande maioria das receitas faz-se diretamente no cesto da sua air fryer. No Bónus incluído encontra também um guia honesto apenas com 2 ou 3 acessórios económicos opcionais que realmente facilitam o dia a dia.</p>
           </details>
         </div>
 
@@ -1182,7 +1231,7 @@
           </a>
           <div class="cta-micro center">
             <span>✓ Acesso imediato em PDF</span>
-            <span>✓ IVA incluído</span>
+            <span>✓ Multibanco, MB WAY e Cartão</span>
             <span>✓ 15 dias de garantia</span>
           </div>
         </div>
@@ -1198,7 +1247,7 @@
     <div class="container footer-inner">
       <div>
         <strong>Cozinha Estaladiça · Claro Editorial</strong> — <span data-config="siteDomain">airfryer.claroeditorial.com</span><br />
-        <span>Suporte: <a style="color:#F5C37E;" data-config-mailto href="mailto:contacto@claroeditorial.com"><span data-config="supportEmail">contacto@claroeditorial.com</span></a></span>
+        <span>Suporte: <a style="color:#F7C983;" data-config-mailto href="mailto:contacto@claroeditorial.com"><span data-config="supportEmail">contacto@claroeditorial.com</span></a></span>
       </div>
       <div class="footer-links">
         <button type="button" data-open-modal="privacidade">Política de Privacidade (RGPD)</button>
@@ -1218,7 +1267,7 @@
       <h3>Dados tratados</h3>
       <ul>
         <li>Dados técnicos de navegação essenciais ao funcionamento da página.</li>
-        <li>Medição de campanhas através do Meta Pixel (páginas vistas e início de checkout). Pode gerir ou bloquear cookies nas definições do seu browser.</li>
+        <li>Medição de campanhas através do Meta Pixel (páginas vistas, visualização de conteúdo e início de checkout). Pode gerir ou bloquear cookies nas definições do seu navegador.</li>
         <li>Dados de compra e faturação processados diretamente pela plataforma Hotmart segundo a respetiva política de privacidade. Não armazenamos dados de pagamento neste site.</li>
       </ul>
       <h3>Os seus direitos (RGPD)</h3>
@@ -1235,7 +1284,7 @@
       </div>
       <p>Estes termos regulam a compra e utilização do guia digital <strong>150 Receitas de Air Fryer com Graus e Minutos Exatos — Cozinha Estaladiça</strong>, disponibilizado em <span data-config="siteDomain">airfryer.claroeditorial.com</span>.</p>
       <h3>Entrega digital</h3>
-      <p>Produto 100% digital em PDF. Após confirmação do pagamento na Hotmart, o acesso aos 4 módulos principais é imediato por e-mail; o bónus exclusivo de rotina, conversor de forno, 15 erros e limpeza é libertado automaticamente ao 7.º dia na mesma área de membros. Não existe envio físico.</p>
+      <p>Produto 100% digital em PDF. Após confirmação do pagamento na Hotmart, o acesso aos 4 módulos principais é imediato por e-mail; o bónus exclusivo de ementas, conversor de forno, 15 erros e limpeza é libertado automaticamente ao 7.º dia na mesma área de acesso. Não existe envio físico.</p>
       <h3>Garantia incondicional de 15 dias</h3>
       <p>Dispõe de 15 dias de garantia incondicional a contar da compra. Caso deseje reembolso integral (12,90 €), pode solicitá-lo diretamente na Hotmart dentro desse prazo.</p>
       <h3>Licença pessoal</h3>
